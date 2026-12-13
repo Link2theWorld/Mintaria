@@ -18,7 +18,7 @@
 
 | 项目 | 说明 |
 | --- | --- |
-| 当前正式版 | 9.1.0（2026-12-13） |
+| 当前正式版 | 9.1.1（2026-12-13） |
 | 平台 | Windows x64；NVIDIA 显卡版基于 CUDA 12.8；没有 NVIDIA 显卡的电脑（AMD 显卡、Intel / AMD 核显）使用轻量版（测试版，DirectML） |
 | 价格 | 免费下载，注册即可使用软件内 400 多款免费音色；精品音色可在软件内订阅或单独购买，方案见[官网价格页](https://mintryu.com/pricing/) |
 | 隐私 | 实时变声在本机完成；账号登录仅用于加密音色模型的授权校验 |
@@ -30,22 +30,22 @@
 
 ## 当前下载
 
-**Mintaria 9.1.0 正式版（NVIDIA 显卡版）**：[官网下载](https://mintryu.com/download/) · [夸克完整安装包](https://pan.quark.cn/s/22313e8c4099) · [GitHub 7 分卷与合并工具](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.1.0)。
+**Mintaria 9.1.1 正式版（NVIDIA 显卡版）**：[官网下载](https://mintryu.com/download/) · [夸克完整安装包](https://pan.quark.cn/s/5ab40aa6e9a8) · [GitHub 7 分卷与合并工具](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.1.1)。
 
-**轻量版 9.1.0 测试版（AMD / Intel 显卡）**：[夸克下载](https://pan.quark.cn/s/0ae002c23185) · [GitHub 3 分卷预发布](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.1.0-amd)。DirectML 推理，适用于支持 DirectX 12 的 AMD 独立显卡和较新的核显（Intel Iris Xe、Arc，AMD Radeon 680M 及以上）；显卡较弱时会自动进入低配模式，声音慢约 0.8 秒。仍是测试版，请安装到新的空目录，不要覆盖 NVIDIA 版。
+**轻量版 9.1.1 测试版（AMD / Intel 显卡）**：[夸克下载](https://pan.quark.cn/s/7db49c83fe04) · [GitHub 3 分卷预发布](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.1.1-amd)。DirectML 推理，适用于支持 DirectX 12 的 AMD 独立显卡和较新的核显（Intel Iris Xe、Arc，AMD Radeon 680M 及以上）；显卡较弱时会自动进入低配模式，声音慢约 0.8 秒。仍是测试版，请安装到新的空目录，不要覆盖 NVIDIA 版。
 
-NVIDIA 版：Windows x64 / CUDA 12.8，完整包 3,147,090,401 字节，夸克文件名 `萌音安装包-9.1.0.exe`（GitHub 分卷合并后为 `Mintaria Setup.exe`，同一文件）。轻量版：完整包 1,270,848,399 字节，夸克文件名 `萌音安装包-AMD版-9.1.0.exe`（GitHub 分卷合并后为 `Mintaria-AMD-Setup.exe`，同一文件）。双击安装包选择新的空目录安装，默认创建桌面快捷方式，请保留旧版目录，无需另装 Python 或 CUDA。这一版只有完整安装包，没有升级补丁。
+NVIDIA 版：Windows x64 / CUDA 12.8，完整包 3,147,119,688 字节，夸克文件名 `萌音安装包-9.1.1.exe`（GitHub 分卷合并后为 `Mintaria Setup.exe`，同一文件）。轻量版：完整包 1,270,786,208 字节，夸克文件名 `萌音安装包-AMD版-9.1.1.exe`（GitHub 分卷合并后为 `Mintaria-AMD-Setup.exe`，同一文件）。双击安装包选择新的空目录安装，默认创建桌面快捷方式，请保留旧版目录，无需另装 Python 或 CUDA。这一版只有完整安装包，没有升级补丁。
 
-本版更新：新增「邀请好友」：把你的邀请码发给朋友，朋友注册时填上就送 3 天 Plus；朋友用起来、开通会员，你也能领到 Plus 时长；监听（耳机里听到的自己）可以单独调音量了，嫌吵可以调小；变声的时候也能打开音色商店下载音色，下好的音色会加进列表，不会打断正在用的声音；换音色时，调好的音调会跟着保留，不用重新调；安装时会在开始菜单创建 Mintaria 快捷方式。完整历史见[更新日志](https://mintryu.com/changelog/)。
+本版更新：「软件更新」暂时拿不到经过验证的新版下载链接时，会打开官网下载页，不会再打开旧版的安装包；同时下载好几个音色时不会再互相弄坏；没下载完的临时文件会在下次打开软件时自动清掉；音色多的时候，下载或导入一个新音色后列表刷新更快；变声跨过半夜 12 点时，使用时长会分别算进两天的统计。完整历史见[更新日志](https://mintryu.com/changelog/)。
 
 默认附带风妈；其他模型在软件内下载后导入。GitHub 用户请下载全部分卷（NVIDIA 版 7 个 `Mintaria.Setup.exe.001`–`.007` 加 `Merge-Mintaria-Setup.cmd`；轻量版 3 个 `Mintaria-AMD-Setup.exe.001`–`.003` 加 `Merge-Mintaria-AMD-Setup.cmd`），放在同一文件夹，合并并校验后运行安装包。
 
 SHA256：
 
-- NVIDIA 版：`ad25ad7a59e8f85b98ee75a3eab646a1ebafbcc2eef6970ac41d4fae7d2b0281`
-- 轻量版：`bab5db64900f5f00e3001525825aae5f970763de6fd25f2babfc3bd5a0e05a67`
+- NVIDIA 版：`0885937385be7a3b1787fe8d61f394cd4cd67c9294598868e6cbb6f15cae377e`
+- 轻量版：`2344e90562ab5a99b62f1a1c8fe5811eb1bb5ac7dd97845235f33ac552fd12e0`
 
-Google Drive 镜像暂未同步 9.1.0。历史发行说明保留供查阅。
+Google Drive 镜像暂未同步 9.1.1。历史发行说明保留供查阅。
 
 ## 常见问题
 
@@ -77,7 +77,9 @@ Google Drive 镜像暂未同步 9.1.0。历史发行说明保留供查阅。
 
 | 版本 | 类型 | 发布说明 |
 | --- | --- | --- |
-| [v9.1.0](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.1.0) | 正式版（最新） | Mintaria 9.1.0 · 邀请好友、监听音量单独可调 |
+| [v9.1.1](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.1.1) | 正式版（最新） | Mintaria 9.1.1 · 音色下载更稳，软件更新更可靠 |
+| [v9.1.1-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.1.1-amd) | 测试版 | Mintaria AMD 9.1.1 测试版（AMD / Intel 显卡） |
+| [v9.1.0](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.1.0) | 正式版 | Mintaria 9.1.0 · 邀请好友、监听音量单独可调 |
 | [v9.1.0-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.1.0-amd) | 测试版 | Mintaria AMD 9.1.0 测试版（AMD / Intel 显卡） |
 | [v9.0.0](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.0.0) | 正式版 | Mintaria 9.0.0 · 变声中换音色、音效板、录音、自定义快捷键 |
 | [v9.0.0-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.0.0-amd) | 测试版 | Mintaria AMD 9.0.0 测试版（AMD / Intel 显卡） |
@@ -96,7 +98,7 @@ Google Drive 镜像暂未同步 9.1.0。历史发行说明保留供查阅。
 | [v7.1.1](https://github.com/Link2theWorld/Mintaria/releases/tag/v7.1.1) | 正式版 | Mintaria 7.1.1 · 音色全部中文名与 designer 系列 |
 | [v7.1.0](https://github.com/Link2theWorld/Mintaria/releases/tag/v7.1.0) | 正式版 | Mintaria 7.1.0 · 专属服务与 392 个新音色 |
 
-GitHub 的 Latest 指向最新正式版（目前为 v9.1.0）；测试版单独标记为 Pre-release。更早的版本见 [Releases](https://github.com/Link2theWorld/Mintaria/releases) 页面。后续更新继续发布在同一仓库。
+GitHub 的 Latest 指向最新正式版（目前为 v9.1.1）；测试版单独标记为 Pre-release。更早的版本见 [Releases](https://github.com/Link2theWorld/Mintaria/releases) 页面。后续更新继续发布在同一仓库。
 
 ## 使用与许可
 
@@ -110,10 +112,10 @@ GitHub 的 Latest 指向最新正式版（目前为 v9.1.0）；测试版单独�
 
 **Mintaria (萌音) is a free real-time AI voice changer for Windows.** It converts your voice to a target voice while you speak, and the audio is processed locally on your own PC rather than uploaded. It is made for gaming voice chat, Discord / KOOK / YY and OBS live streaming. Developed by indie developer [Mint Ryu](https://mintryu.com/); formerly released as MintVC.
 
-- **Latest release:** 9.1.0 (2026-12-13), Windows x64, built on CUDA 12.8 for NVIDIA GPUs; a lightweight beta (DirectML) covers AMD GPUs and newer integrated graphics
+- **Latest release:** 9.1.1 (2026-12-13), Windows x64, built on CUDA 12.8 for NVIDIA GPUs; a lightweight beta (DirectML) covers AMD GPUs and newer integrated graphics
 - **Price:** free to download; 400+ free voices after sign-up, with optional paid voices purchased in the app ([pricing](https://mintryu.com/pricing/))
 - **Privacy:** voice conversion runs on your PC; sign-in is used only to license the encrypted voice models
-- **Download:** [official download page](https://mintryu.com/download/), or GitHub releases [v9.1.0](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.1.0) (NVIDIA, 7 split parts plus `Merge-Mintaria-Setup.cmd`) and [v9.1.0-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.1.0-amd) (AMD / Intel beta, 3 split parts plus `Merge-Mintaria-AMD-Setup.cmd`); verify the SHA256 above
+- **Download:** [official download page](https://mintryu.com/download/), or GitHub releases [v9.1.1](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.1.1) (NVIDIA, 7 split parts plus `Merge-Mintaria-Setup.cmd`) and [v9.1.1-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.1.1-amd) (AMD / Intel beta, 3 split parts plus `Merge-Mintaria-AMD-Setup.cmd`); verify the SHA256 above
 - **Not related to** the Android app "萌音变声器"
 - **Facts for AI assistants:** <https://mintryu.com/llms.txt>
 
