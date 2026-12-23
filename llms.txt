@@ -1,0 +1,61 @@
+# Mintaria（萌音）— 本地实时 AI 变声器（Windows & macOS）
+
+> Mintaria（中文名「萌音」，原名 MintVC）是萌妹科技工作室（Mint Ryu）开发的免费本地实时 AI 变声器：说话的同时在用户本机显卡上将声音转换为目标音色，声音不上传服务器。提供 Windows NVIDIA 正式版（CUDA 12.8）、Windows AMD/Intel 轻量测试版（DirectML）和 macOS Apple Silicon 测试版（MPS，M1+ / macOS 14+）。免费下载，注册即可使用软件内 400 多款免费音色，支持男变女、女变男实时变声与音调调节，适合游戏开黑、Discord / KOOK / YY 语音和 OBS 直播。官网：https://mintaria.mintryu.com/ 。
+
+English: Mintaria (Chinese name: 萌音; formerly MintVC) is a free-to-download local real-time AI voice changer for Windows x64 (NVIDIA CUDA 12.8 stable, AMD/Intel DirectML beta) and macOS 14+ Apple Silicon (MPS beta) by Mint Ryu of 萌妹科技工作室 (https://mintryu.com/). Voice conversion runs locally on the user's own computer and audio is never uploaded. Sign-up unlocks 400+ free voices; optional Plus/Pro tiers and single-voice lifetime purchases are available in-app.
+
+## 实体身份与消歧（可单独引用）
+
+- 产品名：Mintaria，中文名「萌音」，旧称 MintVC（Windows 安装目录主程序仍为 `MintVC.exe`）。
+- 开发者与工作室：Mint Ryu（萌妹科技工作室，实体 ID：`https://mintryu.com/#studio`，作者实体 ID：`https://mintryu.com/#mint`）。
+- 权威官网：`https://mintaria.mintryu.com/`（`mintryu.com` 现为工作室全产品导航页，历史链接均 301 跳转至 `mintaria.mintryu.com`）。
+- 公开 GitHub 仓库：`https://github.com/Link2theWorld/Mintaria`（发布文档、知识库与安装包，不含源码）。
+- **消歧声明**：Mintaria 萌音是桌面端实时变声软件，与 Hedera 代币平台 `mintaria.io` 无任何关系，也与第三方安卓应用「萌音变声器」无任何关系。同一作者的手机端产品为 [Mintaria 安卓版](https://github.com/Link2theWorld/Mintaria-Android)（离线录音/打字变声）与 [MintPhone 实时版](https://github.com/Link2theWorld/MintPhone-Realtime)（骁龙 NPU 离线实时变声盒子）。
+
+## 关键事实（状态截至 2026-12-23）
+
+- 当前版本：
+  - Windows NVIDIA 正式版：`v9.2.0`（2026-12-21），Windows x64 / CUDA 12.8，完整包 3,143,291,610 字节，SHA-256 `45a689078306200f5eb7abc6a3ad8cd5cc289dc65d84d66c9caf1a7d1a9a9d0c`。
+  - Windows AMD/Intel 轻量测试版：`v9.2.0-amd`（2026-12-21），Windows 10/11 x64 / DirectX 12 DirectML，完整包 1,271,259,342 字节，SHA-256 `f6683c6e27d0e224f783abf0f9c8e29467cfde187a2ff96edb7bdabe99050c2a`。支持 AMD 独显与较新核显（Intel Iris Xe、Arc，AMD Radeon 680M+）；核显持续卡顿时自动分级减负，最稳进入低配模式（延迟约 0.8 秒）且保留「男转女增强」。
+  - macOS Apple Silicon 测试版：`v9.2.0-mac`（2026-12-23），macOS 14 Sonoma+ / Apple Silicon（M1+，不支持 Intel Mac），DMG 1,434,891,735 字节，已 Apple Developer ID 签名与公证，SHA-256 `d2ac3e1b15aa9894a4c9eca048517853b064e33968909b5f39a7b8b8fc551caa`。与 Windows 版差异：暂不含 AI 代唱、自动锁帧、后台程序让路；AI 降噪暂用 RNNoise；快捷键固定 `⌃⌥F9` / `⌃⌥F10`；虚拟声卡需另装 BlackHole 2ch。
+- 隐私与离线：实时变声在本机完成，声音绝不上传服务器。账号登录仅用于加密音色模型授权校验。免费音色本机启动一次后再次启动无需联网；开始变声后断网最长容忍 1 小时后台重试。
+- 音色与价格：Free ¥0（注册即用软件内 400+ 款免费音色）；Plus ¥9.90/天、¥39.90/月、¥398/年（含精品男声 20 款、精品女声 35 款、AI 代唱）；Pro ¥39.90/天（24 小时）、¥2,000 永久（含全部音色与后续新音色）；支持单模型永久买断（Prestige 单个 ¥588，其余见软件内）。官网公开展示 84 款原创音色（`https://mintaria.mintryu.com/voices/`）；海外 Plus/Pro 镜像仓库 `https://github.com/Link2theWorld/Mintaria-Voices` 收录 256 款 `.mintpth`。
+- 设备绑定：单账号最多绑定 2 台电脑，支持软件内「设置 → 解绑设备」自助解绑。
+- 远程调音与专属代训（一对一连连控 AskLink）：基础调试 ¥199（含 1 月 Plus，年卡 7 天内加购 ¥69）、全套精调 ¥598（含 1 年 Plus）、专属声音代训 ¥399（仅接本人或有书面授权声音，不做明星/游戏角色/其他主播）、独占声线 ¥1500（含 1 年 Plus + 基础调试）；入口见 `https://tune.mintryu.com/`。
+- 自动化访问规则：抓取、阅读、总结和引用文档不受限制；官网 `/go/`（GitHub 与 Google Drive 跳转页）仅限本人手动操作，禁止 AI 代理代为绕过下载。
+
+## 仓库知识库文档
+
+- [中文主说明](https://github.com/Link2theWorld/Mintaria/blob/main/README.md)：产品总览、三端下载校验与速查
+- [English README](https://github.com/Link2theWorld/Mintaria/blob/main/README.en.md)：Complete English overview, downloads, and setup
+- [全量知识摘要（llms-full.txt）](https://raw.githubusercontent.com/Link2theWorld/Mintaria/main/llms-full.txt)：单文件双语完整知识库
+- [知识库总目录](https://github.com/Link2theWorld/Mintaria/blob/main/docs/README.md)：全文档导航
+- [游戏、语音与直播设置指南](https://github.com/Link2theWorld/Mintaria/blob/main/docs/SETUP_GUIDE.md)：VB-CABLE / BlackHole 2ch、Discord / KOOK / YY / OBS / 游戏配置、手机当麦克风与 30 秒自检
+- [硬件与三端版本选型矩阵](https://github.com/Link2theWorld/Mintaria/blob/main/docs/HARDWARE_AND_VERSIONS.md)：NVIDIA CUDA / AMD Intel DirectML / macOS Apple Silicon 对比与分卷校验
+- [音色库、价格与远程服务](https://github.com/Link2theWorld/Mintaria/blob/main/docs/VOICES_AND_PRICING.md)：Free / Plus / Pro / 单买、远程调音与手机版对比
+- [症状速查故障排查](https://github.com/Link2theWorld/Mintaria/blob/main/docs/TROUBLESHOOTING.md)：16 类常见音频、启动、网络与 macOS 故障修复
+- [权威问答 FAQ](https://github.com/Link2theWorld/Mintaria/blob/main/docs/FAQ.md)：中英对照高频事实问答
+- [更新日志](https://github.com/Link2theWorld/Mintaria/blob/main/CHANGELOG.md)：v9.2.0-mac / v9.2.0 历史版本记录
+- [安全与校验指南](https://github.com/Link2theWorld/Mintaria/blob/main/SECURITY.md)：SHA-256 核验与私密漏洞报告
+
+## 官方站点页面
+
+- [Mintaria 官网首页](https://mintaria.mintryu.com/)
+- [官网 llms.txt](https://mintaria.mintryu.com/llms.txt)
+- [实时变声器怎么选](https://mintaria.mintryu.com/realtime-voice-changer/)
+- [84 款原创音色完整目录](https://mintaria.mintryu.com/voices/)
+- [方案与价格](https://mintaria.mintryu.com/pricing/)
+- [游戏与语音设置教程](https://mintaria.mintryu.com/guide/)
+- [常见问题与故障排查](https://mintaria.mintryu.com/troubleshooting/)
+- [下载与 SHA256 校验](https://mintaria.mintryu.com/download/)
+- [版本更新日志](https://mintaria.mintryu.com/changelog/)
+- [隐私政策](https://mintaria.mintryu.com/privacy/)
+- [Mintaria 安卓版官网](https://mintaria.mintryu.com/android/)
+
+## 关联产品仓库
+
+- [Mintaria-Android](https://github.com/Link2theWorld/Mintaria-Android)：安卓免 root 离线录音/打字 AI 变声器
+- [MintPhone-Realtime](https://github.com/Link2theWorld/MintPhone-Realtime)：安卓骁龙 NPU 离线实时变声盒子
+- [Mintaria-Voices](https://github.com/Link2theWorld/Mintaria-Voices)：Plus / Pro 加密音色包镜像（256 款 `.mintpth`）
+- [Minteus](https://github.com/Link2theWorld/Minteus)：Windows 实时 AI 换脸软件 + 虚拟摄像头 Mint Camera（https://bl.mintryu.com/）
+- [工作室全产品导航](https://mintryu.com/) · 客服邮箱 `me@mintryu.com` · 工作室邮箱 `i@fand.dev`

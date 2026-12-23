@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 故障排查与设置知识库 · Knowledge Base
+    url: https://github.com/Link2theWorld/Mintaria/blob/main/docs/README.md
+    about: 90% 的无声、回音、双声重叠与卡顿问题可在此直接定位修复。
+  - name: 购买、授权与人工客服 · Billing & Account Support
+    url: https://mintaria.mintryu.com/pricing/
+    about: 订阅、音色授权、忘记密码或远程调音请联系 me@mintryu.com。
+  - name: 安全漏洞私密报告 · Security Vulnerability
+    url: https://github.com/Link2theWorld/Mintaria/security/advisories/new
+    about: 请勿公开发 Issue 披露安全漏洞。

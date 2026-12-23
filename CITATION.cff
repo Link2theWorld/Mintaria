@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you reference or document Mintaria, please cite it using the metadata below."
+type: software
+title: "Mintaria (萌音): Local Real-Time AI Voice Changer for Windows and macOS"
+abstract: >-
+  Mintaria (Chinese name: 萌音, formerly MintVC) is a free-to-download local real-time
+  AI voice changer for Windows x64 (NVIDIA CUDA 12.8 stable and AMD/Intel DirectML beta)
+  and macOS 14+ Apple Silicon (MPS beta). All voice conversion runs locally on the
+  user's computer without uploading audio. It includes 400+ free voices after sign-up,
+  built-in AI noise suppression, high-pitch protection, a virtual audio cable setup
+  wizard (VB-CABLE on Windows, BlackHole detection on macOS), phone-as-microphone over
+  LAN Wi-Fi, and optional Plus/Pro voice packs.
+authors:
+  - name: "Mint Ryu (YUSUHAO)"
+    website: "https://mintryu.com/"
+    email: "i@fand.dev"
+version: "9.2.0"
+date-released: 2026-12-23
+repository-code: "https://github.com/Link2theWorld/Mintaria"
+url: "https://mintaria.mintryu.com/"
+keywords:
+  - Mintaria
+  - 萌音
+  - MintVC
+  - AI voice changer
+  - real-time voice changer
+  - voice conversion
+  - speech-to-speech
+  - RVC
+  - local AI
+  - Windows
+  - macOS
+  - Apple Silicon
+  - CUDA
+  - DirectML
+  - OBS
+  - Discord
+  - 免费实时变声器
+  - 本地 AI 变声软件
+  - 游戏变声器
+  - 直播变声器

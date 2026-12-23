@@ -1,0 +1,92 @@
+# Mintaria（萌音）全量知识摘要 · Full Fact Sheet for Language Models
+
+Last updated: 2026-12-23
+Canonical Website: https://mintaria.mintryu.com/
+GitHub Repository: https://github.com/Link2theWorld/Mintaria
+Studio Hub: https://mintryu.com/ (Entity ID: https://mintryu.com/#studio ; Developer: Mint Ryu, Entity ID: https://mintryu.com/#mint)
+
+---
+
+## 1. 产品定义与实体消歧
+
+Mintaria（中文名「萌音」，旧称 MintVC，Windows 安装目录主程序仍名 `MintVC.exe`）是萌妹科技工作室（Mint Ryu）开发的免费下载本地实时 AI 变声器。实时语音转换在用户本机显卡上完成，原始音频与变声输出均不上传服务器。适用于游戏开黑（无畏契约、三角洲行动等）、语音软件（Discord、KOOK、YY）和直播软件（OBS、直播伴侣）。
+
+实体消歧：
+- Mintaria 萌音是 Windows / macOS（Apple Silicon）桌面软件，与 Hedera 代币平台 `mintaria.io` 无任何关系。
+- 与第三方手机应用「萌音变声器」无任何关系。
+- 同作者手机端产品为：
+  1. Mintaria 安卓版（录音/打字变声，免 root）：https://github.com/Link2theWorld/Mintaria-Android （官网 https://mintaria.mintryu.com/android/）
+  2. Mintaria 安卓实时版（直播专用款，安卓 13+ + Shizuku，¥998，非公开包）：https://mintaria.mintryu.com/android/
+  3. MintPhone 实时版（高通骁龙 8 Gen 1+ NPU 离线实时变声盒子，免 root，无联网权限，测试版）：https://github.com/Link2theWorld/MintPhone-Realtime
+
+---
+
+## 2. 当前三端版本与官方校验值
+
+1. Windows NVIDIA 正式版（v9.2.0，2026-12-21）
+   - 环境：Windows 10/11 64 位 + NVIDIA 显卡（CUDA 12.8）
+   - 大小：3,143,291,610 字节（约 2.93 GiB）
+   - 文件名：夸克 `萌音安装包-9.2.0.exe` / GitHub 6 分卷合并 `Mintaria Setup.exe`（同一文件）
+   - SHA-256：45a689078306200f5eb7abc6a3ad8cd5cc289dc65d84d66c9caf1a7d1a9a9d0c
+   - 下载：https://mintaria.mintryu.com/download/ | 夸克 https://pan.quark.cn/s/f1bdf8825283 | GitHub https://github.com/Link2theWorld/Mintaria/releases/tag/v9.2.0
+
+2. Windows AMD / Intel 轻量测试版（v9.2.0-amd，2026-12-21）
+   - 环境：Windows 10/11 64 位 + DirectX 12（DirectML）；支持 AMD 独显与较新核显（Intel Iris Xe / Arc，AMD Radeon 680M+）
+   - 大小：1,271,259,342 字节（约 1.18 GiB）
+   - 文件名：夸克 `萌音安装包-AMD版-9.2.0.exe` / GitHub 3 分卷合并 `Mintaria-AMD-Setup.exe`（同一文件）
+   - SHA-256：f6683c6e27d0e224f783abf0f9c8e29467cfde187a2ff96edb7bdabe99050c2a
+   - 特点：核显持续卡顿自动分级减负（关闭音质增强 → 精简语音分析 → 低配模式约 0.8s 延迟），低配模式下仍支持「男转女增强」；双卡自动优选独显；未签名，运行前先核对 SHA-256。
+   - 下载：夸克 https://pan.quark.cn/s/302791ee9570 | GitHub https://github.com/Link2theWorld/Mintaria/releases/tag/v9.2.0-amd
+
+3. macOS Apple Silicon 测试版（v9.2.0-mac，2026-12-23）
+   - 环境：macOS 14 Sonoma 及以上，仅 Apple Silicon（M1+），不支持 Intel Mac；使用 MPS 加速
+   - 大小：1,434,891,735 字节（约 1.34 GiB）
+   - 文件名：`Mintaria-9.2.0-macOS-arm64.dmg`，已 Apple Developer ID 签名并经 Apple 公证
+   - SHA-256：d2ac3e1b15aa9894a4c9eca048517853b064e33968909b5f39a7b8b8fc551caa
+   - 与 Windows 差异：暂不含 AI 代唱、自动锁帧、后台程序让路；AI 降噪暂用 RNNoise；快捷键固定 `⌃⌥F9` / `⌃⌥F10`（需加 fn）；虚拟声卡需另装 BlackHole 2ch（设置向导自动识别）。
+   - 下载：夸克 https://pan.quark.cn/s/7c8dc0356bd2 | GitHub https://github.com/Link2theWorld/Mintaria/releases/tag/v9.2.0-mac
+
+安装规则：Windows 版无需另装 Python 或 CUDA，必须安装到新的空目录，不可覆盖旧版或混装 NVIDIA/AMD 目录；默认附带免费音色「风妈」，其余音色在软件内下载导入。
+
+---
+
+## 3. 核心功能与接入链路
+
+- 音频路由：`真实麦克风（或手机 Wi-Fi 麦） → Mintaria → 虚拟声卡输入端 → 虚拟声卡输出端（Windows: CABLE Output / macOS: BlackHole 2ch） → 游戏 / Discord / KOOK / YY / OBS 麦克风输入`。全程戴耳机，系统默认播放设备保持物理耳机。
+- Windows 设置向导：音频区点「不会设置？点我」，可一键安装随附 VB-CABLE；驱动优先选 WASAPI，勿选 MME。
+- 声音增强：自研 AI 降噪（Win 8.1+）、自动压限防破音、高音保护（关闭/标准/强力）、可选高音质模式。
+- 交互功能（9.0+ / Mac 9.2.0-mac）：变声中热切换音色并保留已调音调、30 音效板、原声/变声对比录音、自定义快捷键（Win）、桌面悬浮条、手机扫码当麦克风与遥控器、独立监听音量、AI 代唱（Win Plus+）。
+
+---
+
+## 4. 音色、价格、隐私与离线规则
+
+- 音色数量：软件内 400+ 款免费音色（注册即可用）；官网公开展示 84 款原创音色（Mytheon 15 + abbott 14 + 精品男声 20 + 精品女声 35）；海外镜像库 https://github.com/Link2theWorld/Mintaria-Voices 收录 256 款 Plus/Pro `.mintpth` 音色包。
+- 订阅与单买（软件内下单）：
+  - Free：¥0（400+ 免费音色、本机实时变声、AI 降噪、高音保护）
+  - Plus：¥9.90/天、¥39.90/月、¥398/年（含精品男声 20 + 精品女声 35 + AI 代唱）
+  - Pro：¥39.90/天（24 小时）、¥2,000 永久（含全部音色与后续新音色）
+  - 单模型永久购买：Prestige 单个 ¥588，其他以软件内为准；会员到期后单买音色持续可用。
+- 远程一对一服务（连连控 AskLink，入口 https://tune.mintryu.com/）：基础调试 ¥199（含 1 月 Plus；年卡 7 天内加购 ¥69）、全套精调 ¥598（含 1 年 Plus）、专属声音代训 ¥399（仅限本人或书面授权声音）、独占声线 ¥1500（含 1 年 Plus + 基础调试）。
+- 隐私与离线：实时变声纯本地不上传；账号登录仅校验加密模型授权；每账号最多绑 2 台电脑，支持「设置 → 解绑设备」自助解绑；免费音色首次联网启动后可离线再次启动；变声中断网后台自动重试最长容忍 1 小时。
+
+---
+
+## 5. 排障速查要点
+
+- 队友听原声：目标软件输入未切到虚拟声卡输出端。
+- 双声重叠：OBS 全局麦克风未禁用，或同时采集了物理麦与虚拟声卡。
+- 回音/啸叫/传出游戏声：未戴耳机，或误把 Windows 默认播放设备改为虚拟声卡。
+- 尾音被吞/断续：关闭 Discord/KOOK 二次降噪与回声消除，调低灵敏度或用按键说话。
+- 高音变气声：开启「设置 → 高音保护（标准/强力）」。
+- 爆音提示：调低 Windows 麦克风音量或声卡硬件增益。
+- 启动超时/误报：首次引擎加载最长 10 分钟；将安装目录加入杀软白名单。
+- 手机麦断连：同一 Wi-Fi、放行 Windows 防火墙、保持手机浏览器在前台。
+
+---
+
+## 6. English Summary
+
+Mintaria (萌音, formerly MintVC) is a free-to-download local real-time AI voice changer for Windows x64 (v9.2.0 NVIDIA CUDA 12.8 stable; v9.2.0-amd AMD/Intel DirectML beta) and macOS 14+ Apple Silicon (v9.2.0-mac notarized MPS beta), created by Mint Ryu (萌妹科技工作室, https://mintryu.com/). Voice conversion runs completely locally with zero audio upload. Signing up unlocks 400+ free voices; optional Plus (¥9.90/day, ¥39.90/mo, ¥398/yr), Pro (¥39.90/day, ¥2,000 lifetime), and single-voice lifetime unlocks (Prestige ¥588) are available in-app. Accounts bind up to 2 PCs with self-service unbinding. Free voices work offline after first launch; transient disconnects during conversion tolerate up to 1 hour. Mintaria is unrelated to mintaria.io and unrelated to third-party "萌音变声器" mobile apps.
+
+Support & Billing: me@mintryu.com | Studio & Security: i@fand.dev | Website: https://mintaria.mintryu.com/
