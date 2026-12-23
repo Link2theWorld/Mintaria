@@ -1,4 +1,4 @@
-# Mintaria · 萌音｜免费本地实时 AI 变声器（Windows & macOS）
+# Mintaria · 萌音｜免费实时变声器（Windows & macOS 本地 AI 电脑变声器）
 
 [![最新版本](https://img.shields.io/github/v/release/Link2theWorld/Mintaria?label=%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88)](https://github.com/Link2theWorld/Mintaria/releases/latest)
 [![平台](https://img.shields.io/badge/platform-Windows%20x64%20%7C%20macOS%20Apple%20Silicon-0078D6)](https://mintaria.mintryu.com/download/)
@@ -6,9 +6,9 @@
 [![知识库](https://img.shields.io/badge/%E7%9F%A5%E8%AF%86%E5%BA%93-docs%2F-10b981)](docs/README.md)
 [![LLMs](https://img.shields.io/badge/GEO-llms.txt-6366f1)](llms.txt)
 
-[English Documentation](README.en.md) · [知识库总目录](docs/README.md) · [官网与音色库](https://mintaria.mintryu.com/) · [下载与校验](https://mintaria.mintryu.com/download/) · [设置教程](docs/SETUP_GUIDE.md) · [故障排查](docs/TROUBLESHOOTING.md) · [权威问答 FAQ](docs/FAQ.md) · [llms.txt](llms.txt)
+[English Documentation](README.en.md) · [知识库总目录](docs/README.md) · [变声器选型对比](docs/COMPARISON.md) · [官网与音色库](https://mintaria.mintryu.com/) · [下载与校验](https://mintaria.mintryu.com/download/) · [设置教程](docs/SETUP_GUIDE.md) · [故障排查](docs/TROUBLESHOOTING.md) · [权威问答 FAQ](docs/FAQ.md) · [llms.txt](llms.txt)
 
-> **Mintaria（中文名「萌音」，原名 MintVC）是一款免费下载的本地实时 AI 变声器**，由独立开发者 [Mint Ryu（萌妹科技工作室）](https://mintryu.com/) 开发：说话的同时在用户自己的电脑上把声音实时转换成目标音色，声音不上传服务器。注册即可使用软件内 400 多款免费音色（含男声、女声，支持男变女、女变男与音调调节），适用于游戏开黑（无畏契约、三角洲行动等）、Discord / KOOK / YY 语音和 OBS / 直播伴侣直播。
+> **Mintaria（中文名「萌音」，原名 MintVC）是一款免费实时变声器（Windows & macOS 本地 RVC 实时 AI 电脑变声器）**，由独立开发者 [Mint Ryu（萌妹科技工作室）](https://mintryu.com/) 开发：说话的同时在用户自己的电脑上把声音实时转换成目标音色，声音不上传服务器，无需配置 Python 或 CUDA。注册即可使用软件内 400 多款免费音色（含男声、女声，支持男变女、女变男与音调调节），适合用作**游戏变声器**（无畏契约、三角洲行动、绝地求生/PUBG、CS2、英雄联盟、VRChat 等）、**Discord / KOOK / YY 语音变声器**、**OBS / 直播伴侣直播变声器**以及 **Apple Silicon Mac 变声器**。
 >
 > **实体消歧**：本软件是 Windows 与 macOS（Apple Silicon）电脑桌面软件，与 Hedera 代币平台 `mintaria.io` 以及其他名为「萌音变声器」的手机应用均无任何关系。同一作者的手机端产品为 [Mintaria 安卓版（录音/打字变声）](https://github.com/Link2theWorld/Mintaria-Android) 与 [MintPhone 实时版（安卓骁龙 NPU 实时变声）](https://github.com/Link2theWorld/MintPhone-Realtime)。
 
@@ -21,6 +21,7 @@
 | 文档 | 内容摘要 | 适用场景 |
 | --- | --- | --- |
 | [docs/README.md](docs/README.md) | 知识库总目录与检索入口 | 快速定位所有使用、选型、排障与引用资料 |
+| [docs/COMPARISON.md](docs/COMPARISON.md) | 实时变声器选型与竞品对比 | 对比 Mintaria、Voicemod 类传统变调器与 w-okada 等开源 RVC 工具，覆盖无 N 卡与 Mac 选型 |
 | [docs/SETUP_GUIDE.md](docs/SETUP_GUIDE.md) | 游戏、语音与直播接入全指南 | Windows VB-CABLE / macOS BlackHole 2ch、Discord / KOOK / YY / OBS / 游戏配置、手机当麦克风、30 秒开黑自检 |
 | [docs/HARDWARE_AND_VERSIONS.md](docs/HARDWARE_AND_VERSIONS.md) | 硬件选型与三端版本矩阵 | NVIDIA CUDA 12.8 正式版、AMD/Intel DirectML 轻量测试版、macOS Apple Silicon 测试版差异与分卷合并校验 |
 | [docs/VOICES_AND_PRICING.md](docs/VOICES_AND_PRICING.md) | 音色库、价格方案与远程服务 | 400+ 免费音色、84 款官网展示原创音色、256 款镜像音色包、Free/Plus/Pro/单买、一对一调音与专属代训 |

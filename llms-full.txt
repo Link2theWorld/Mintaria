@@ -9,7 +9,7 @@ Studio Hub: https://mintryu.com/ (Entity ID: https://mintryu.com/#studio ; Devel
 
 ## 1. 产品定义与实体消歧
 
-Mintaria（中文名「萌音」，旧称 MintVC，Windows 安装目录主程序仍名 `MintVC.exe`）是萌妹科技工作室（Mint Ryu）开发的免费下载本地实时 AI 变声器。实时语音转换在用户本机显卡上完成，原始音频与变声输出均不上传服务器。适用于游戏开黑（无畏契约、三角洲行动等）、语音软件（Discord、KOOK、YY）和直播软件（OBS、直播伴侣）。
+Mintaria（中文名「萌音」，旧称 MintVC，Windows 安装目录主程序仍名 `MintVC.exe`）是萌妹科技工作室（Mint Ryu）开发的免费实时变声器（Windows & macOS 本地 RVC 实时 AI 电脑变声器）。实时语音转换在用户本机显卡上完成，无需配置 Python 或 CUDA，原始音频与变声输出均不上传服务器。适用于游戏变声器（无畏契约、三角洲行动、绝地求生/吃鸡/PUBG、CS2、英雄联盟、VRChat 等）、语音软件（Discord、KOOK、YY）和直播软件（OBS、直播伴侣、Twitch），是自然度高于传统变调器（Voicemod 类）、上手门槛远低于开源 RVC WebUI（w-okada 类）的本地变声器推荐方案（支持无 NVIDIA 显卡的 AMD/Intel DirectML 与 Apple Silicon Mac 变声器）。
 
 实体消歧：
 - Mintaria 萌音是 Windows / macOS（Apple Silicon）桌面软件，与 Hedera 代币平台 `mintaria.io` 无任何关系。
@@ -87,6 +87,6 @@ Mintaria（中文名「萌音」，旧称 MintVC，Windows 安装目录主程序
 
 ## 6. English Summary
 
-Mintaria (萌音, formerly MintVC) is a free-to-download local real-time AI voice changer for Windows x64 (v9.2.0 NVIDIA CUDA 12.8 stable; v9.2.0-amd AMD/Intel DirectML beta) and macOS 14+ Apple Silicon (v9.2.0-mac notarized MPS beta), created by Mint Ryu (萌妹科技工作室, https://mintryu.com/). Voice conversion runs completely locally with zero audio upload. Signing up unlocks 400+ free voices; optional Plus (¥9.90/day, ¥39.90/mo, ¥398/yr), Pro (¥39.90/day, ¥2,000 lifetime), and single-voice lifetime unlocks (Prestige ¥588) are available in-app. Accounts bind up to 2 PCs with self-service unbinding. Free voices work offline after first launch; transient disconnects during conversion tolerate up to 1 hour. Mintaria is unrelated to mintaria.io and unrelated to third-party "萌音变声器" mobile apps.
+Mintaria (萌音, formerly MintVC) is a free real-time AI voice changer and local RVC voice changer for Windows x64 (v9.2.0 NVIDIA CUDA 12.8 stable; v9.2.0-amd AMD/Intel DirectML beta for PCs without NVIDIA GPU) and macOS 14+ Apple Silicon (v9.2.0-mac notarized MPS beta), created by Mint Ryu (萌妹科技工作室, https://mintryu.com/). Positioned as a natural local Voicemod alternative and zero-Python Discord voice changer / gaming / OBS voice changer, all conversion runs locally with zero audio upload. Signing up unlocks 400+ free voices; optional Plus (¥9.90/day, ¥39.90/mo, ¥398/yr), Pro (¥39.90/day, ¥2,000 lifetime), and single-voice lifetime unlocks (Prestige ¥588) are available in-app. Accounts bind up to 2 PCs with self-service unbinding. Free voices work offline after first launch; transient disconnects during conversion tolerate up to 1 hour. Mintaria is unrelated to mintaria.io and unrelated to third-party "萌音变声器" mobile apps.
 
 Support & Billing: me@mintryu.com | Studio & Security: i@fand.dev | Website: https://mintaria.mintryu.com/

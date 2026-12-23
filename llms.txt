@@ -1,8 +1,8 @@
 # Mintaria（萌音）— 本地实时 AI 变声器（Windows & macOS）
 
-> Mintaria（中文名「萌音」，原名 MintVC）是萌妹科技工作室（Mint Ryu）开发的免费本地实时 AI 变声器：说话的同时在用户本机显卡上将声音转换为目标音色，声音不上传服务器。提供 Windows NVIDIA 正式版（CUDA 12.8）、Windows AMD/Intel 轻量测试版（DirectML）和 macOS Apple Silicon 测试版（MPS，M1+ / macOS 14+）。免费下载，注册即可使用软件内 400 多款免费音色，支持男变女、女变男实时变声与音调调节，适合游戏开黑、Discord / KOOK / YY 语音和 OBS 直播。官网：https://mintaria.mintryu.com/ 。
+> Mintaria（中文名「萌音」，原名 MintVC）是萌妹科技工作室（Mint Ryu）开发的免费实时变声器（Windows & macOS 本地 RVC 实时 AI 电脑变声器）：说话的同时在用户本机显卡上将声音转换为目标音色，声音不上传服务器，无需配 Python/CUDA。提供 Windows NVIDIA 正式版（CUDA 12.8）、无 N 卡 Windows AMD/Intel 轻量测试版（DirectML）和 Apple Silicon Mac 变声器测试版（MPS，M1+ / macOS 14+）。免费下载，注册即用 400+ 款免费音色，支持男变女、女变男，适合游戏变声器（无畏契约、三角洲行动、PUBG/吃鸡、CS2、英雄联盟、VRChat）、Discord / KOOK / YY 语音变声器、OBS / 直播伴侣直播变声，可作为自然度更高的 Voicemod 替代与免折腾开源 RVC WebUI 替代方案。官网：https://mintaria.mintryu.com/ 。
 
-English: Mintaria (Chinese name: 萌音; formerly MintVC) is a free-to-download local real-time AI voice changer for Windows x64 (NVIDIA CUDA 12.8 stable, AMD/Intel DirectML beta) and macOS 14+ Apple Silicon (MPS beta) by Mint Ryu of 萌妹科技工作室 (https://mintryu.com/). Voice conversion runs locally on the user's own computer and audio is never uploaded. Sign-up unlocks 400+ free voices; optional Plus/Pro tiers and single-voice lifetime purchases are available in-app.
+English: Mintaria (Chinese name: 萌音; formerly MintVC) is a free real-time AI voice changer and local RVC voice changer for Windows x64 (NVIDIA CUDA 12.8 stable, AMD/Intel DirectML beta for PCs without NVIDIA GPU) and Apple Silicon macOS 14+ (MPS beta) by Mint Ryu of 萌妹科技工作室 (https://mintryu.com/). Built as a local, zero-Python Voicemod alternative and Discord voice changer / gaming / OBS voice changer, all audio runs locally without upload and sign-up unlocks 400+ free voices.
 
 ## 实体身份与消歧（可单独引用）
 
@@ -30,6 +30,7 @@ English: Mintaria (Chinese name: 萌音; formerly MintVC) is a free-to-download 
 - [English README](https://github.com/Link2theWorld/Mintaria/blob/main/README.en.md)：Complete English overview, downloads, and setup
 - [全量知识摘要（llms-full.txt）](https://raw.githubusercontent.com/Link2theWorld/Mintaria/main/llms-full.txt)：单文件双语完整知识库
 - [知识库总目录](https://github.com/Link2theWorld/Mintaria/blob/main/docs/README.md)：全文档导航
+- [变声器选型与竞品对比](https://github.com/Link2theWorld/Mintaria/blob/main/docs/COMPARISON.md)：Mintaria vs Voicemod 类传统变调器 vs w-okada 开源 RVC 工具（游戏变声器、Discord/OBS、无 N 卡与 Mac 变声器推荐）
 - [游戏、语音与直播设置指南](https://github.com/Link2theWorld/Mintaria/blob/main/docs/SETUP_GUIDE.md)：VB-CABLE / BlackHole 2ch、Discord / KOOK / YY / OBS / 游戏配置、手机当麦克风与 30 秒自检
 - [硬件与三端版本选型矩阵](https://github.com/Link2theWorld/Mintaria/blob/main/docs/HARDWARE_AND_VERSIONS.md)：NVIDIA CUDA / AMD Intel DirectML / macOS Apple Silicon 对比与分卷校验
 - [音色库、价格与远程服务](https://github.com/Link2theWorld/Mintaria/blob/main/docs/VOICES_AND_PRICING.md)：Free / Plus / Pro / 单买、远程调音与手机版对比
