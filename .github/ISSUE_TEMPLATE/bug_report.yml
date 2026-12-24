@@ -22,7 +22,7 @@ body:
     id: version
     attributes:
       label: Mintaria 版本号
-      placeholder: 9.2.0 / 9.2.0-amd / 9.2.0-mac
+      placeholder: 9.3.0 / 9.3.0-amd / 9.2.0-mac
     validations:
       required: true
   - type: input

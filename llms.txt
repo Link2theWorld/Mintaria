@@ -12,11 +12,11 @@ English: Mintaria (Chinese name: 萌音; formerly MintVC) is a free real-time AI
 - 公开 GitHub 仓库：`https://github.com/Link2theWorld/Mintaria`（发布文档、知识库与安装包，不含源码）。
 - **消歧声明**：Mintaria 萌音是桌面端实时变声软件，与 Hedera 代币平台 `mintaria.io` 无任何关系，也与第三方安卓应用「萌音变声器」无任何关系。同一作者的手机端产品为 [Mintaria 安卓版](https://github.com/Link2theWorld/Mintaria-Android)（离线录音/打字变声）与 [MintPhone 实时版](https://github.com/Link2theWorld/MintPhone-Realtime)（骁龙 NPU 离线实时变声盒子）。
 
-## 关键事实（状态截至 2026-12-23）
+## 关键事实（状态截至 2026-12-24）
 
 - 当前版本：
-  - Windows NVIDIA 正式版：`v9.2.0`（2026-12-21），Windows x64 / CUDA 12.8，完整包 3,143,291,610 字节，SHA-256 `45a689078306200f5eb7abc6a3ad8cd5cc289dc65d84d66c9caf1a7d1a9a9d0c`。
-  - Windows AMD/Intel 轻量测试版：`v9.2.0-amd`（2026-12-21），Windows 10/11 x64 / DirectX 12 DirectML，完整包 1,271,259,342 字节，SHA-256 `f6683c6e27d0e224f783abf0f9c8e29467cfde187a2ff96edb7bdabe99050c2a`。支持 AMD 独显与较新核显（Intel Iris Xe、Arc，AMD Radeon 680M+）；核显持续卡顿时自动分级减负，最稳进入低配模式（延迟约 0.8 秒）且保留「男转女增强」。
+  - Windows NVIDIA 正式版：`v9.3.0`（2026-12-24），Windows x64 / CUDA 12.8，完整包 3,143,264,051 字节，SHA-256 `b2dc273a4cb4f80536b329719d0321a6c1f08de4fbeca4f687a032134569dc1b`。
+  - Windows AMD/Intel 轻量测试版：`v9.3.0-amd`（2026-12-24），Windows 10/11 x64 / DirectX 12 DirectML，完整包 463,119,317 字节，SHA-256 `bf1bbcdfb7b9c2a24aaaa0bbeb55ab896935c4ac94cfb76497e1aa8492aefb7d`。支持 AMD 独显与较新核显（Intel Iris Xe、Arc，AMD Radeon 680M+）；全新变声引擎，电脑跟不上时会自动换到更稳的低配模式（延迟约 0.8 秒），且保留「男转女增强」；这一版没有「AI 代唱」，也没有软件内更新。
   - macOS Apple Silicon 测试版：`v9.2.0-mac`（2026-12-23），macOS 14 Sonoma+ / Apple Silicon（M1+，不支持 Intel Mac），DMG 1,434,891,735 字节，已 Apple Developer ID 签名与公证，SHA-256 `d2ac3e1b15aa9894a4c9eca048517853b064e33968909b5f39a7b8b8fc551caa`。与 Windows 版差异：暂不含 AI 代唱、自动锁帧、后台程序让路；AI 降噪暂用 RNNoise；快捷键固定 `⌃⌥F9` / `⌃⌥F10`；虚拟声卡需另装 BlackHole 2ch。
 - 隐私与离线：实时变声在本机完成，声音绝不上传服务器。账号登录仅用于加密音色模型授权校验。免费音色本机启动一次后再次启动无需联网；开始变声后断网最长容忍 1 小时后台重试。
 - 音色与价格：Free ¥0（注册即用软件内 400+ 款免费音色）；Plus ¥9.90/天、¥39.90/月、¥398/年（含精品男声 20 款、精品女声 35 款、AI 代唱）；Pro ¥39.90/天（24 小时）、¥2,000 永久（含全部音色与后续新音色）；支持单模型永久买断（Prestige 单个 ¥588，其余见软件内）。官网公开展示 84 款原创音色（`https://mintaria.mintryu.com/voices/`）；海外 Plus/Pro 镜像仓库 `https://github.com/Link2theWorld/Mintaria-Voices` 收录 256 款 `.mintpth`。
@@ -36,7 +36,7 @@ English: Mintaria (Chinese name: 萌音; formerly MintVC) is a free real-time AI
 - [音色库、价格与远程服务](https://github.com/Link2theWorld/Mintaria/blob/main/docs/VOICES_AND_PRICING.md)：Free / Plus / Pro / 单买、远程调音与手机版对比
 - [症状速查故障排查](https://github.com/Link2theWorld/Mintaria/blob/main/docs/TROUBLESHOOTING.md)：16 类常见音频、启动、网络与 macOS 故障修复
 - [权威问答 FAQ](https://github.com/Link2theWorld/Mintaria/blob/main/docs/FAQ.md)：中英对照高频事实问答
-- [更新日志](https://github.com/Link2theWorld/Mintaria/blob/main/CHANGELOG.md)：v9.2.0-mac / v9.2.0 历史版本记录
+- [更新日志](https://github.com/Link2theWorld/Mintaria/blob/main/CHANGELOG.md)：v9.3.0 / v9.2.0-mac 历史版本记录
 - [安全与校验指南](https://github.com/Link2theWorld/Mintaria/blob/main/SECURITY.md)：SHA-256 核验与私密漏洞报告
 
 ## 官方站点页面

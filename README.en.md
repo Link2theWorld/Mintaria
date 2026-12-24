@@ -20,12 +20,12 @@ This public repository hosts Mintaria's official documentation, structured knowl
 
 | Attribute | Details |
 | --- | --- |
-| Latest Releases | **Windows NVIDIA Stable v9.2.0** (2026-12-21); **Windows AMD/Intel DirectML Beta v9.2.0-amd** (2026-12-21); **macOS Apple Silicon Beta v9.2.0-mac** (2026-12-23) |
+| Latest Releases | **Windows NVIDIA Stable v9.3.0** (2026-12-24); **Windows AMD/Intel DirectML Beta v9.3.0-amd** (2026-12-24); **macOS Apple Silicon Beta v9.2.0-mac** (2026-12-23) |
 | Platforms & Acceleration | Windows 10/11 x64 (CUDA 12.8 for NVIDIA GPUs; DirectML beta for AMD GPUs and newer Intel/AMD iGPUs); macOS 14 Sonoma+ on Apple Silicon M1+ via MPS (no Intel Mac build) |
 | Pricing | Free to download; **400+ free voices** after sign-up. Optional **Plus** (¥9.90/day, ¥39.90/mo, ¥398/yr), **Pro** (¥39.90/day, ¥2,000 lifetime), or single-model lifetime purchase (Prestige ¥588 each) |
 | Privacy & Offline Mode | Voice conversion runs 100% locally on your GPU; login only verifies licenses for encrypted voice models. Free voices work offline after initial activation on that PC; transient disconnects during live conversion tolerate up to 1 hour of background retries |
 | Voice Library | **400+ free in-app voices** + **84 publicly showcased original voices** at [mintaria.mintryu.com/voices/](https://mintaria.mintryu.com/voices/) + **256 encrypted Plus/Pro `.mintpth` mirror packs** in [Mintaria-Voices](https://github.com/Link2theWorld/Mintaria-Voices) |
-| Key Features | One-click VB-CABLE setup wizard (Windows) / BlackHole detection (macOS), AI noise suppression, auto clip protection, high-pitch protection, High-Quality mode, live voice hot-switching with pitch retention, 30-clip soundboard, before/after recording, phone-as-mic & phone remote over LAN Wi-Fi, AI Singing (Windows Plus+) |
+| Key Features | One-click VB-CABLE setup wizard (Windows) / BlackHole detection (macOS), AI noise suppression, auto clip protection, high-pitch protection, High-Quality mode, live voice hot-switching with pitch retention, 30-clip soundboard, before/after recording, phone-as-mic & phone remote over LAN Wi-Fi, AI Singing (Windows NVIDIA build, Plus+) |
 | Device Binding | Up to **2 computers** per account; self-service unbinding in **Settings → Unbind Device** |
 | Official Website | <https://mintaria.mintryu.com/> |
 
@@ -35,13 +35,13 @@ This public repository hosts Mintaria's official documentation, structured knowl
 
 | Edition | Target Hardware | Download | Exact Size | SHA-256 |
 | --- | --- | --- | --- | --- |
-| **v9.2.0 Stable (NVIDIA)** | Windows 10/11 x64, NVIDIA GPU (CUDA 12.8) | [GitHub v9.2.0](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.2.0) · [Official Download](https://mintaria.mintryu.com/download/) · [Quark](https://pan.quark.cn/s/f1bdf8825283) | 3,143,291,610 B | `45a689078306200f5eb7abc6a3ad8cd5cc289dc65d84d66c9caf1a7d1a9a9d0c` |
-| **v9.2.0-amd Beta (Lightweight)** | Windows 10/11 x64, AMD GPU or newer Intel/AMD iGPU (DirectX 12 / DirectML) | [GitHub v9.2.0-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.2.0-amd) · [Quark](https://pan.quark.cn/s/302791ee9570) | 1,271,259,342 B | `f6683c6e27d0e224f783abf0f9c8e29467cfde187a2ff96edb7bdabe99050c2a` |
+| **v9.3.0 Stable (NVIDIA)** | Windows 10/11 x64, NVIDIA GPU (CUDA 12.8) | [GitHub v9.3.0](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.3.0) · [Official Download](https://mintaria.mintryu.com/download/) · [Quark](https://pan.quark.cn/s/51ce6ed13bf9) | 3,143,264,051 B | `b2dc273a4cb4f80536b329719d0321a6c1f08de4fbeca4f687a032134569dc1b` |
+| **v9.3.0-amd Beta (Lightweight)** | Windows 10/11 x64, AMD GPU or newer Intel/AMD iGPU (DirectX 12 / DirectML) | [GitHub v9.3.0-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.3.0-amd) · [Quark](https://pan.quark.cn/s/b4373f7165ed) | 463,119,317 B | `bf1bbcdfb7b9c2a24aaaa0bbeb55ab896935c4ac94cfb76497e1aa8492aefb7d` |
 | **v9.2.0-mac Beta (Apple Silicon)** | macOS 14 Sonoma+, Apple Silicon (M1 or newer) | [GitHub v9.2.0-mac](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.2.0-mac) · [Quark DMG](https://pan.quark.cn/s/7c8dc0356bd2) | 1,434,891,735 B | `d2ac3e1b15aa9894a4c9eca048517853b064e33968909b5f39a7b8b8fc551caa` |
 
 ### Installation Notes
 
-- **Windows (GitHub split archives):** Download all 6 parts `Mintaria.Setup.exe.001`–`.006` + `Merge-Mintaria-Setup.cmd` (or 3 parts `Mintaria-AMD-Setup.exe.001`–`.003` + `Merge-Mintaria-AMD-Setup.cmd` for DirectML) into one folder and run the `.cmd` script to merge and verify SHA-256. Always install into a **new empty folder** (do not overwrite older versions or mix NVIDIA and AMD builds). No separate Python or CUDA installation is required.
+- **Windows (GitHub split archives):** For the NVIDIA build, download all 6 parts `Mintaria.Setup.exe.001`–`.006` + `Merge-Mintaria-Setup.cmd` into one folder and run the `.cmd` script to merge and verify SHA-256. The AMD/Intel build is a single `Mintaria-AMD-Setup.exe` (new engine; AI Singing is not included in this version). Always install into a **new empty folder** (do not overwrite older versions or mix NVIDIA and AMD builds). No separate Python or CUDA installation is required.
 - **macOS (Apple Silicon):** Open `Mintaria-9.2.0-macOS-arm64.dmg`, drag Mintaria to Applications, and grant microphone permission on first launch. The DMG is signed with an **Apple Developer ID and notarized by Apple**. To route converted audio into Discord/OBS/games, install [BlackHole 2ch](https://existential.audio/blackhole/) (the setup wizard detects it automatically).
 - **Bundled voice:** Each installer includes one free default voice (风妈). All other free and paid voices are downloaded and imported inside the app's voice showcase (overseas Plus/Pro mirrors are also hosted at [Mintaria-Voices](https://github.com/Link2theWorld/Mintaria-Voices)).
 

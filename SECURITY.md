@@ -10,7 +10,7 @@
 
 ### Windows 校验 SHA-256（PowerShell）
 
-下载完整安装包（或运行 `Merge-Mintaria-Setup.cmd` / `Merge-Mintaria-AMD-Setup.cmd` 合并分卷）后，在安装包目录运行：
+下载完整安装包（N 卡版从 GitHub 下载时，先运行 `Merge-Mintaria-Setup.cmd` 合并分卷）后，在安装包目录运行：
 
 ```powershell
 Get-FileHash ".\Mintaria Setup.exe" -Algorithm SHA256
@@ -20,8 +20,8 @@ Get-FileHash ".\Mintaria-AMD-Setup.exe" -Algorithm SHA256
 
 对比输出与本仓库 [README.md](README.md#当前版本下载与-sha-256-校验) 或 Release 中 `*-SHA256SUMS.txt` 的值：
 
-- `v9.2.0`（NVIDIA 正式版）：`45a689078306200f5eb7abc6a3ad8cd5cc289dc65d84d66c9caf1a7d1a9a9d0c`
-- `v9.2.0-amd`（AMD/Intel 轻量测试版）：`f6683c6e27d0e224f783abf0f9c8e29467cfde187a2ff96edb7bdabe99050c2a`
+- `v9.3.0`（NVIDIA 正式版）：`b2dc273a4cb4f80536b329719d0321a6c1f08de4fbeca4f687a032134569dc1b`
+- `v9.3.0-amd`（AMD/Intel 轻量测试版）：`bf1bbcdfb7b9c2a24aaaa0bbeb55ab896935c4ac94cfb76497e1aa8492aefb7d`
 
 > Windows 轻量版与部分历史安装包未经商业代码签名，Windows SmartScreen 可能会提示未知发布者。请**务必先核对 SHA-256 完全一致**，再选择「更多信息 → 仍要运行」。如校验值不一致，请立即删除文件并重新从官方渠道下载。
 
