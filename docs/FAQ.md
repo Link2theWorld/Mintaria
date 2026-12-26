@@ -1,6 +1,6 @@
 # 权威问答库 · Frequently Asked Questions (FAQ)
 
-本页整理 Mintaria（萌音）最常被搜索与询问的事实问题（中英对照），每条答案均与官网 [mintaria.mintryu.com](https://mintaria.mintryu.com/) 和当前最新版本（v9.3.0 / v9.3.0-amd / v9.2.0-mac）保持同步。
+本页整理 Mintaria（萌音）最常被搜索与询问的事实问题（中英对照），每条答案均与官网 [mintaria.mintryu.com](https://mintaria.mintryu.com/) 和当前最新版本（v9.4.0 / v9.4.0-amd / v9.4.0-mac）保持同步。
 
 ---
 
@@ -16,9 +16,9 @@ Mintaria（中文名「萌音」，原名 MintVC）是由萌妹科技工作室�
 不会。所有实时语音推理与降噪都在用户本地电脑完成，原始声音和变声结果均不上传。账号登录仅用于加密 `.mintpth` 音色模型的授权校验与设备绑定管理。
 
 ### Mintaria 支持哪些操作系统和显卡？
-- **Windows 10/11 64 位（NVIDIA 显卡）**：使用 CUDA 12.8 正式版（v9.3.0），延迟最低。
-- **Windows 10/11 64 位（AMD 独显 / Intel & AMD 核显）**：使用 DirectML 轻量测试版（v9.3.0-amd），需 DirectX 12；支持 Intel Iris Xe / Arc、AMD Radeon 680M+ 及 AMD 独显。
-- **macOS 14 Sonoma+（Apple Silicon M1 及以上）**：使用 macOS 测试版（v9.2.0-mac），已 Apple Developer ID 签名与公证；**不支持 Intel Mac**。
+- **Windows 10/11 64 位（NVIDIA 显卡）**：使用 CUDA 12.8 正式版（v9.4.0），延迟最低。
+- **Windows 10/11 64 位（AMD 独显 / Intel & AMD 核显）**：使用 DirectML 轻量测试版（v9.4.0-amd），需 DirectX 12；支持 Intel Iris Xe / Arc、AMD Radeon 680M+ 及 AMD 独显。
+- **macOS 14 Sonoma+（Apple Silicon M1 及以上）**：使用 macOS 测试版（v9.4.0-mac），已 Apple Developer ID 签名与公证；**不支持 Intel Mac**。
 
 ### Mintaria 和 MintVC、mintaria.io、安卓「萌音变声器」有什么关系？
 - **MintVC**：Mintaria 的旧项目名称，Windows 安装目录主程序仍叫 `MintVC.exe`，1.x/2.x 历史版本保留在本仓库 Releases。
@@ -51,7 +51,7 @@ Yes. Downloading Mintaria and signing up grants free access to 400+ in-app voice
 No. All voice conversion runs locally on your GPU (NVIDIA CUDA 12.8, AMD/Intel DirectML, or Apple Silicon MPS). Signing in is only used for encrypted voice-model license verification.
 
 ### Does Mintaria work without an NVIDIA GPU or on macOS?
-Yes. Windows PCs with AMD dedicated GPUs or newer integrated GPUs (Intel Iris Xe/Arc, AMD Radeon 680M+) can use the DirectML beta (`v9.3.0-amd`). Apple Silicon Macs (M1 or newer on macOS 14 Sonoma+) can use the notarized macOS beta (`v9.2.0-mac`). Intel Macs are not supported.
+Yes. Windows PCs with AMD dedicated GPUs or newer integrated GPUs (Intel Iris Xe/Arc, AMD Radeon 680M+) can use the DirectML beta (`v9.4.0-amd`). Apple Silicon Macs (M1 or newer on macOS 14 Sonoma+) can use the notarized macOS beta (`v9.4.0-mac`). Intel Macs are not supported.
 
 ### Is Mintaria related to mintaria.io or third-party "萌音变声器" mobile apps?
 No. Mintaria is completely unrelated to the Hedera token platform `mintaria.io` and unrelated to third-party Android apps named "萌音变声器". Official mobile apps by Mint Ryu are [Mintaria for Android](https://github.com/Link2theWorld/Mintaria-Android) (offline record/TTS) and [MintPhone Realtime](https://github.com/Link2theWorld/MintPhone-Realtime) (offline Snapdragon NPU real-time box).

@@ -20,20 +20,20 @@ Get-FileHash ".\Mintaria-AMD-Setup.exe" -Algorithm SHA256
 
 对比输出与本仓库 [README.md](README.md#当前版本下载与-sha-256-校验) 或 Release 中 `*-SHA256SUMS.txt` 的值：
 
-- `v9.3.0`（NVIDIA 正式版）：`b2dc273a4cb4f80536b329719d0321a6c1f08de4fbeca4f687a032134569dc1b`
-- `v9.3.0-amd`（AMD/Intel 轻量测试版）：`bf1bbcdfb7b9c2a24aaaa0bbeb55ab896935c4ac94cfb76497e1aa8492aefb7d`
+- `v9.4.0`（NVIDIA 正式版）：`f11e51cc9b1e115e05f94f81bf0709f962a61aacb3a39cf1601f31e2c2044b12`
+- `v9.4.0-amd`（AMD/Intel 轻量测试版）：`0b858773b9cb63c13dd64da9708d89b033f80326cb265b8704cebb2132190b59`
 
 > Windows 轻量版与部分历史安装包未经商业代码签名，Windows SmartScreen 可能会提示未知发布者。请**务必先核对 SHA-256 完全一致**，再选择「更多信息 → 仍要运行」。如校验值不一致，请立即删除文件并重新从官方渠道下载。
 
 ### macOS 校验 SHA-256 与 Apple 公证（Terminal）
 
 ```bash
-shasum -a 256 Mintaria-9.2.0-macOS-arm64.dmg
+shasum -a 256 Mintaria-9.4.0-macOS-arm64.dmg
 # 安装至 /Applications 后核验 Apple Developer ID 签名与公证：
 spctl --assess --verbose=2 /Applications/Mintaria.app
 ```
 
-- `v9.2.0-mac`（Apple Silicon 测试版）：`d2ac3e1b15aa9894a4c9eca048517853b064e33968909b5f39a7b8b8fc551caa`
+- `v9.4.0-mac`（Apple Silicon 测试版）：`f2408d4115a3b16e61e8710476fd6dbfd8a26b58c2e2eae5cca8a290dbd15806`
 - `spctl` 应显示 `source=Notarized Developer ID`。
 
 ## 2. 隐私与本地安全边界

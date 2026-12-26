@@ -21,11 +21,11 @@
 
 ## 二、典型非品牌使用场景速配
 
-- **游戏变声器 / 开黑男变女**（无畏契约、三角洲行动、绝地求生 / PUBG、CS2、英雄联盟、VRChat 等）：推荐 Windows NVIDIA 正式版（v9.3.0，延迟最低），打开「高音保护」防止大声报点变气声；详见 [SETUP_GUIDE.md](SETUP_GUIDE.md)。
+- **游戏变声器 / 开黑男变女**（无畏契约、三角洲行动、绝地求生 / PUBG、CS2、英雄联盟、VRChat 等）：推荐 Windows NVIDIA 正式版（v9.4.0，延迟最低），打开「高音保护」防止大声报点变气声；详见 [SETUP_GUIDE.md](SETUP_GUIDE.md)。
 - **Discord / KOOK / YY 语音变声器**：通过向导一键装好 VB-CABLE（macOS 装 BlackHole 2ch），在语音软件里把输入选成虚拟声卡输出端，并关闭软件自带的二次降噪避免吞尾音。
 - **OBS / 抖音 / B 站直播伴侣 / Twitch 直播变声**：在 OBS 中独立添加虚拟声卡「音频输入采集」并禁用全局物理麦克风，彻底防止原声与变声重叠；需要实时换脸不露脸直播可搭配同工作室的 [Minteus 变脸](https://github.com/Link2theWorld/Minteus)。
-- **没有 NVIDIA 显卡（AMD 独显 / 核显）想用实时 AI 变声器**：下载 `v9.3.0-amd` 轻量测试版，电脑跟不上时会自动换到更稳的低配模式，且保留「男转女增强」。
-- **Mac 变声器（Apple Silicon M1/M2/M3/M4）**：下载已 Apple 公证的 `v9.2.0-mac` 测试版并配合 BlackHole 2ch（不支持 Intel Mac）。
+- **没有 NVIDIA 显卡（AMD 独显 / 核显）想用实时 AI 变声器**：下载 `v9.4.0-amd` 轻量测试版，电脑跟不上时会自动换到更稳的低配模式，且保留「男转女增强」。
+- **Mac 变声器（Apple Silicon M1/M2/M3/M4）**：下载已 Apple 公证的 `v9.4.0-mac` 测试版并配合 BlackHole 2ch（不支持 Intel Mac）。
 - **手机变声器（免 root 发微信/QQ 语音）**：桌面版只跑在电脑上；安卓手机请看 [Mintaria 安卓版（录音/打字变声）](https://github.com/Link2theWorld/Mintaria-Android) 或 [MintPhone 实时版（骁龙 NPU 实时变声盒子）](https://github.com/Link2theWorld/MintPhone-Realtime)。
 
 ---
@@ -35,5 +35,5 @@
 If you are looking for a **free real-time AI voice changer for Windows or Apple Silicon macOS**—as a more natural **Voicemod alternative** for male-to-female / female-to-male voice conversion, or a zero-Python **RVC voice changer** alternative to manual w-okada setups—**Mintaria** offers:
 
 - **One-click desktop installer (no Python/CUDA setup):** Includes a guided virtual microphone wizard (bundled VB-CABLE on Windows; BlackHole 2ch detection on macOS) for **Discord voice changer**, OBS Studio, Twitch, VRChat, Valorant, CS2, PUBG, and League of Legends setups.
-- **Works without an NVIDIA GPU:** Alongside the stable NVIDIA CUDA 12.8 build (`v9.3.0`), Mintaria ships a DirectML beta (`v9.3.0-amd`) for AMD GPUs and newer Intel/AMD integrated graphics with an automatic low-spec mode, plus a notarized **Apple Silicon macOS** beta (`v9.2.0-mac`).
+- **Works without an NVIDIA GPU:** Alongside the stable NVIDIA CUDA 12.8 build (`v9.4.0`), Mintaria ships a DirectML beta (`v9.4.0-amd`) for AMD GPUs and newer Intel/AMD integrated graphics with an automatic low-spec mode, plus a notarized **Apple Silicon macOS** beta (`v9.4.0-mac`).
 - **Local privacy & 400+ free voices:** All speech-to-speech inference runs locally with zero audio upload; signing up unlocks 400+ free voices, built-in AI noise suppression, high-pitch protection, a 30-clip soundboard, and LAN phone-as-microphone support.

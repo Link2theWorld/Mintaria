@@ -1,6 +1,6 @@
 # Mintaria（萌音）全量知识摘要 · Full Fact Sheet for Language Models
 
-Last updated: 2026-12-23
+Last updated: 2026-12-27
 Canonical Website: https://mintaria.mintryu.com/
 GitHub Repository: https://github.com/Link2theWorld/Mintaria
 Studio Hub: https://mintryu.com/ (Entity ID: https://mintryu.com/#studio ; Developer: Mint Ryu, Entity ID: https://mintryu.com/#mint)
@@ -23,28 +23,28 @@ Mintaria（中文名「萌音」，旧称 MintVC，Windows 安装目录主程序
 
 ## 2. 当前三端版本与官方校验值
 
-1. Windows NVIDIA 正式版（v9.3.0，2026-12-24）
+1. Windows NVIDIA 正式版（v9.4.0，2026-12-27）
    - 环境：Windows 10/11 64 位 + NVIDIA 显卡（CUDA 12.8）
-   - 大小：3,143,264,051 字节（约 2.93 GiB）
-   - 文件名：夸克 `萌音安装包-9.3.0.exe` / GitHub 6 分卷合并 `Mintaria Setup.exe`（同一文件）
-   - SHA-256：b2dc273a4cb4f80536b329719d0321a6c1f08de4fbeca4f687a032134569dc1b
-   - 下载：https://mintaria.mintryu.com/download/ | 夸克 https://pan.quark.cn/s/51ce6ed13bf9 | GitHub https://github.com/Link2theWorld/Mintaria/releases/tag/v9.3.0
+   - 大小：3,144,694,304 字节（约 2.93 GiB）
+   - 文件名：夸克 `萌音安装包-9.4.0.exe` / GitHub 6 分卷合并 `Mintaria Setup.exe`（同一文件）
+   - SHA-256：f11e51cc9b1e115e05f94f81bf0709f962a61aacb3a39cf1601f31e2c2044b12
+   - 下载：https://mintaria.mintryu.com/download/ | 夸克 https://pan.quark.cn/s/15386d78332f | GitHub https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.0
 
-2. Windows AMD / Intel 轻量测试版（v9.3.0-amd，2026-12-24）
+2. Windows AMD / Intel 轻量测试版（v9.4.0-amd，2026-12-27）
    - 环境：Windows 10/11 64 位 + DirectX 12（DirectML）；支持 AMD 独显与较新核显（Intel Iris Xe / Arc，AMD Radeon 680M+）
-   - 大小：463,119,317 字节（约 442 MiB）
-   - 文件名：夸克 `萌音安装包-AMD版-9.3.0.exe` / GitHub `Mintaria-AMD-Setup.exe`（同一文件）
-   - SHA-256：bf1bbcdfb7b9c2a24aaaa0bbeb55ab896935c4ac94cfb76497e1aa8492aefb7d
+   - 大小：463,681,802 字节（约 442 MiB）
+   - 文件名：夸克 `萌音安装包-AMD版-9.4.0.exe` / GitHub `Mintaria-AMD-Setup.exe`（同一文件）
+   - SHA-256：0b858773b9cb63c13dd64da9708d89b033f80326cb265b8704cebb2132190b59
    - 特点：全新变声引擎，首次开始变声会给显卡测速；电脑跟不上时会自动换到更稳的低配模式（延迟约 0.8 秒），低配模式下仍支持「男转女增强」；核显太慢时自动改用处理器变声；没有「AI 代唱」和软件内更新；双卡自动优选独显；未签名，运行前先核对 SHA-256。
-   - 下载：夸克 https://pan.quark.cn/s/b4373f7165ed | GitHub https://github.com/Link2theWorld/Mintaria/releases/tag/v9.3.0-amd
+   - 下载：夸克 https://pan.quark.cn/s/d04dc30f885a | GitHub https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.0-amd
 
-3. macOS Apple Silicon 测试版（v9.2.0-mac，2026-12-23）
+3. macOS Apple Silicon 测试版（v9.4.0-mac，2026-12-26）
    - 环境：macOS 14 Sonoma 及以上，仅 Apple Silicon（M1+），不支持 Intel Mac；使用 MPS 加速
-   - 大小：1,434,891,735 字节（约 1.34 GiB）
-   - 文件名：`Mintaria-9.2.0-macOS-arm64.dmg`，已 Apple Developer ID 签名并经 Apple 公证
-   - SHA-256：d2ac3e1b15aa9894a4c9eca048517853b064e33968909b5f39a7b8b8fc551caa
+   - 大小：1,434,797,429 字节（约 1.34 GiB）
+   - 文件名：`Mintaria-9.4.0-macOS-arm64.dmg`，已 Apple Developer ID 签名并经 Apple 公证
+   - SHA-256：f2408d4115a3b16e61e8710476fd6dbfd8a26b58c2e2eae5cca8a290dbd15806
    - 与 Windows 差异：暂不含 AI 代唱、自动锁帧、后台程序让路；AI 降噪暂用 RNNoise；快捷键固定 `⌃⌥F9` / `⌃⌥F10`（需加 fn）；虚拟声卡需另装 BlackHole 2ch（设置向导自动识别）。
-   - 下载：夸克 https://pan.quark.cn/s/7c8dc0356bd2 | GitHub https://github.com/Link2theWorld/Mintaria/releases/tag/v9.2.0-mac
+   - 下载：夸克 https://pan.quark.cn/s/7c8dc0356bd2 | GitHub https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.0-mac
 
 安装规则：Windows 版无需另装 Python 或 CUDA，必须安装到新的空目录，不可覆盖旧版或混装 NVIDIA/AMD 目录；默认附带免费音色「风妈」，其余音色在软件内下载导入。
 
@@ -55,7 +55,7 @@ Mintaria（中文名「萌音」，旧称 MintVC，Windows 安装目录主程序
 - 音频路由：`真实麦克风（或手机 Wi-Fi 麦） → Mintaria → 虚拟声卡输入端 → 虚拟声卡输出端（Windows: CABLE Output / macOS: BlackHole 2ch） → 游戏 / Discord / KOOK / YY / OBS 麦克风输入`。全程戴耳机，系统默认播放设备保持物理耳机。
 - Windows 设置向导：音频区点「不会设置？点我」，可一键安装随附 VB-CABLE；驱动优先选 WASAPI，勿选 MME。
 - 声音增强：自研 AI 降噪（Win 8.1+）、自动压限防破音、高音保护（关闭/标准/强力）、可选高音质模式。
-- 交互功能（9.0+ / Mac 9.2.0-mac）：变声中热切换音色并保留已调音调、30 音效板、原声/变声对比录音、自定义快捷键（Win）、桌面悬浮条、手机扫码当麦克风与遥控器、独立监听音量、AI 代唱（Win N 卡版 Plus+）。
+- 交互功能（9.0+ / Mac 9.2.0-mac 起）：变声中热切换音色并保留已调音调、30 音效板、原声/变声对比录音、自定义快捷键（Win）、桌面悬浮条、手机扫码当麦克风与遥控器、独立监听音量、AI 代唱（Win N 卡版 Plus+）。
 
 ---
 
@@ -87,6 +87,6 @@ Mintaria（中文名「萌音」，旧称 MintVC，Windows 安装目录主程序
 
 ## 6. English Summary
 
-Mintaria (萌音, formerly MintVC) is a free real-time AI voice changer and local RVC voice changer for Windows x64 (v9.3.0 NVIDIA CUDA 12.8 stable; v9.3.0-amd AMD/Intel DirectML beta for PCs without NVIDIA GPU) and macOS 14+ Apple Silicon (v9.2.0-mac notarized MPS beta), created by Mint Ryu (萌妹科技工作室, https://mintryu.com/). Positioned as a natural local Voicemod alternative and zero-Python Discord voice changer / gaming / OBS voice changer, all conversion runs locally with zero audio upload. Signing up unlocks 400+ free voices; optional Plus (¥9.90/day, ¥39.90/mo, ¥398/yr), Pro (¥39.90/day, ¥2,000 lifetime), and single-voice lifetime unlocks (Prestige ¥588) are available in-app. Accounts bind up to 2 PCs with self-service unbinding. Free voices work offline after first launch; transient disconnects during conversion tolerate up to 1 hour. Mintaria is unrelated to mintaria.io and unrelated to third-party "萌音变声器" mobile apps.
+Mintaria (萌音, formerly MintVC) is a free real-time AI voice changer and local RVC voice changer for Windows x64 (v9.4.0 NVIDIA CUDA 12.8 stable; v9.4.0-amd AMD/Intel DirectML beta for PCs without NVIDIA GPU) and macOS 14+ Apple Silicon (v9.4.0-mac notarized MPS beta), created by Mint Ryu (萌妹科技工作室, https://mintryu.com/). Positioned as a natural local Voicemod alternative and zero-Python Discord voice changer / gaming / OBS voice changer, all conversion runs locally with zero audio upload. Signing up unlocks 400+ free voices; optional Plus (¥9.90/day, ¥39.90/mo, ¥398/yr), Pro (¥39.90/day, ¥2,000 lifetime), and single-voice lifetime unlocks (Prestige ¥588) are available in-app. Accounts bind up to 2 PCs with self-service unbinding. Free voices work offline after first launch; transient disconnects during conversion tolerate up to 1 hour. Mintaria is unrelated to mintaria.io and unrelated to third-party "萌音变声器" mobile apps.
 
 Support & Billing: me@mintryu.com | Studio & Security: i@fand.dev | Website: https://mintaria.mintryu.com/
