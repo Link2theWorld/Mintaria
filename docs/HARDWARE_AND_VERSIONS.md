@@ -6,14 +6,14 @@ Mintaria 目前提供 **3 个桌面发行分支**，全部在用户本机执行�
 
 ## 一眼选对版本
 
-| 维度 | Windows NVIDIA 正式版（v9.4.0） | Windows 轻量测试版（v9.4.0-amd） | macOS Apple 芯片测试版（v9.4.0-mac） |
+| 维度 | Windows NVIDIA 正式版（v9.4.0） | Windows 轻量测试版（v9.4.1-amd） | macOS Apple 芯片测试版（v9.4.0-mac） |
 | --- | --- | --- | --- |
 | **当前状态** | 正式版（稳定推荐） | 测试版（Pre-release） | 测试版（Pre-release，已公证） |
 | **发布日期** | 2026-12-27 | 2026-12-27 | 2026-12-26 |
 | **系统要求** | Windows 10 / 11 64 位 | Windows 10 / 11 64 位 + DirectX 12 | macOS 14 Sonoma 及以上（仅 Apple Silicon M1+） |
 | **显卡 / 芯片** | NVIDIA 独立显卡 | AMD 独立显卡；较新核显（Intel Iris Xe / Arc、AMD Radeon 680M+） | Apple M1 / M2 / M3 / M4 系列（**不支持 Intel Mac**） |
 | **推理后端** | CUDA 12.8 | DirectML | Apple Silicon GPU（MPS，默认处理块 200ms） |
-| **安装包大小** | 3,144,694,304 字节（约 2.93 GiB） | 463,681,802 字节（约 442 MiB） | 1,434,797,429 字节（约 1.34 GiB） |
+| **安装包大小** | 3,144,694,304 字节（约 2.93 GiB） | 463,611,188 字节（约 442 MiB） | 1,434,797,429 字节（约 1.34 GiB） |
 | **延迟表现** | 最低（推荐开黑与实时直播） | 高于 NVIDIA 版；弱核显自动低配模式约 0.8 秒 | 测试中，随型号与负载不同有所差异 |
 | **AI 降噪** | Mintaria 自研 AI 降噪（8.1+） | Mintaria 自研 AI 降噪（8.1+） | RNNoise（暂未同步自研新降噪） |
 | **AI 代唱** | 支持（Plus 及以上） | 没有，需要请继续用 [v9.2.0-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.2.0-amd) | 暂不支持 |
@@ -25,12 +25,12 @@ Mintaria 目前提供 **3 个桌面发行分支**，全部在用户本机执行�
 
 ---
 
-## Windows 轻量版（AMD / Intel 显卡）v9.4.0 关键机制
+## Windows 轻量版（AMD / Intel 显卡）v9.4.1 关键机制
 
 - **双显卡优先独显（9.1.2+）**：当电脑同时拥有核显和 AMD/Intel 独立显卡时（如 RX 6900 XT 配带核显 CPU），自动优先使用独立显卡。
 - **全新变声引擎（9.3.0 起）**：专门给没有 N 卡的电脑写的，安装包从 1.18 GiB 缩小到约 442 MiB。
 - **首次测速（9.3.0 起）**：第一次点「开始变声」会给显卡测一次速，自动挑最快的算法，大约半分钟，慢的电脑可能要一分多钟；以后每次开始只要几秒。
-- **自动选更稳的方式**：电脑跟不上时自动换到「低配模式」（声音慢约 0.8 秒）；核显太慢时自动改用处理器变声；引擎中途出错会自己重启。
+- **自动选更稳的方式**：电脑跟不上时自动换到「低配模式」（声音慢约 0.8 秒）；核显太慢，或者变声途中被游戏等程序占住、忙不过来时，自动改用处理器变声（9.4.1 起）；引擎中途出错会自己重启。
 - **低配模式也能用「男转女增强」**。
 - **这一版没有「AI 代唱」**，需要这个功能请继续用 [v9.2.0-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.2.0-amd)；登录、设置和导入过的音色两个版本共用，打开新版前请先完全退出旧版。
 
@@ -46,12 +46,12 @@ Mintaria 目前提供 **3 个桌面发行分支**，全部在用户本机执行�
 - 精确大小：`3,144,694,304` 字节
 - SHA-256：`f11e51cc9b1e115e05f94f81bf0709f962a61aacb3a39cf1601f31e2c2044b12`
 
-### 2. Windows AMD / Intel 轻量测试版（v9.4.0-amd）
+### 2. Windows AMD / Intel 轻量测试版（v9.4.1-amd）
 
-- 夸克网盘文件名：`萌音安装包-AMD版-9.4.0.exe`（[夸克下载](https://pan.quark.cn/s/d04dc30f885a)）
-- GitHub 文件名：`Mintaria-AMD-Setup.exe`（[GitHub v9.4.0-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.0-amd)，单个安装包，不用合并分卷）
-- 精确大小：`463,681,802` 字节
-- SHA-256：`0b858773b9cb63c13dd64da9708d89b033f80326cb265b8704cebb2132190b59`
+- 夸克网盘文件名：`萌音安装包-AMD版-9.4.1.exe`（[夸克下载](https://pan.quark.cn/s/3d2f6996368c)）
+- GitHub 文件名：`Mintaria-AMD-Setup.exe`（[GitHub v9.4.1-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.1-amd)，单个安装包，不用合并分卷）
+- 精确大小：`463,611,188` 字节
+- SHA-256：`554e27242f050857ace2cda8a939d738d552d2fd5da9c10d2beb893a96bc64e9`
 
 ### 3. macOS Apple Silicon 测试版（v9.4.0-mac）
 

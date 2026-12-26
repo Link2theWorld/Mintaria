@@ -21,7 +21,7 @@ Get-FileHash ".\Mintaria-AMD-Setup.exe" -Algorithm SHA256
 对比输出与本仓库 [README.md](README.md#当前版本下载与-sha-256-校验) 或 Release 中 `*-SHA256SUMS.txt` 的值：
 
 - `v9.4.0`（NVIDIA 正式版）：`f11e51cc9b1e115e05f94f81bf0709f962a61aacb3a39cf1601f31e2c2044b12`
-- `v9.4.0-amd`（AMD/Intel 轻量测试版）：`0b858773b9cb63c13dd64da9708d89b033f80326cb265b8704cebb2132190b59`
+- `v9.4.1-amd`（AMD/Intel 轻量测试版）：`554e27242f050857ace2cda8a939d738d552d2fd5da9c10d2beb893a96bc64e9`
 
 > Windows 轻量版与部分历史安装包未经商业代码签名，Windows SmartScreen 可能会提示未知发布者。请**务必先核对 SHA-256 完全一致**，再选择「更多信息 → 仍要运行」。如校验值不一致，请立即删除文件并重新从官方渠道下载。
 

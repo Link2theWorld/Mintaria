@@ -20,7 +20,7 @@ This public repository hosts Mintaria's official documentation, structured knowl
 
 | Attribute | Details |
 | --- | --- |
-| Latest Releases | **Windows NVIDIA Stable v9.4.0** (2026-12-27); **Windows AMD/Intel DirectML Beta v9.4.0-amd** (2026-12-27); **macOS Apple Silicon Beta v9.4.0-mac** (2026-12-26) |
+| Latest Releases | **Windows NVIDIA Stable v9.4.0** (2026-12-27); **Windows AMD/Intel DirectML Beta v9.4.1-amd** (2026-12-27); **macOS Apple Silicon Beta v9.4.0-mac** (2026-12-26) |
 | Platforms & Acceleration | Windows 10/11 x64 (CUDA 12.8 for NVIDIA GPUs; DirectML beta for AMD GPUs and newer Intel/AMD iGPUs); macOS 14 Sonoma+ on Apple Silicon M1+ via MPS (no Intel Mac build) |
 | Pricing | Free to download; **400+ free voices** after sign-up. Optional **Plus** (¥9.90/day, ¥39.90/mo, ¥398/yr), **Pro** (¥39.90/day, ¥2,000 lifetime), or single-model lifetime purchase (Prestige ¥588 each) |
 | Privacy & Offline Mode | Voice conversion runs 100% locally on your GPU; login only verifies licenses for encrypted voice models. Free voices work offline after initial activation on that PC; transient disconnects during live conversion tolerate up to 1 hour of background retries |
@@ -36,7 +36,7 @@ This public repository hosts Mintaria's official documentation, structured knowl
 | Edition | Target Hardware | Download | Exact Size | SHA-256 |
 | --- | --- | --- | --- | --- |
 | **v9.4.0 Stable (NVIDIA)** | Windows 10/11 x64, NVIDIA GPU (CUDA 12.8) | [GitHub v9.4.0](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.0) · [Official Download](https://mintaria.mintryu.com/download/) · [Quark](https://pan.quark.cn/s/15386d78332f) | 3,144,694,304 B | `f11e51cc9b1e115e05f94f81bf0709f962a61aacb3a39cf1601f31e2c2044b12` |
-| **v9.4.0-amd Beta (Lightweight)** | Windows 10/11 x64, AMD GPU or newer Intel/AMD iGPU (DirectX 12 / DirectML) | [GitHub v9.4.0-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.0-amd) · [Quark](https://pan.quark.cn/s/d04dc30f885a) | 463,681,802 B | `0b858773b9cb63c13dd64da9708d89b033f80326cb265b8704cebb2132190b59` |
+| **v9.4.1-amd Beta (Lightweight)** | Windows 10/11 x64, AMD GPU or newer Intel/AMD iGPU (DirectX 12 / DirectML) | [GitHub v9.4.1-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.1-amd) · [Quark](https://pan.quark.cn/s/3d2f6996368c) | 463,611,188 B | `554e27242f050857ace2cda8a939d738d552d2fd5da9c10d2beb893a96bc64e9` |
 | **v9.4.0-mac Beta (Apple Silicon)** | macOS 14 Sonoma+, Apple Silicon (M1 or newer) | [GitHub v9.4.0-mac](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.0-mac) · [Quark DMG](https://pan.quark.cn/s/7c8dc0356bd2) | 1,434,797,429 B | `f2408d4115a3b16e61e8710476fd6dbfd8a26b58c2e2eae5cca8a290dbd15806` |
 
 ### Installation Notes

@@ -30,13 +30,13 @@ Mintaria（中文名「萌音」，旧称 MintVC，Windows 安装目录主程序
    - SHA-256：f11e51cc9b1e115e05f94f81bf0709f962a61aacb3a39cf1601f31e2c2044b12
    - 下载：https://mintaria.mintryu.com/download/ | 夸克 https://pan.quark.cn/s/15386d78332f | GitHub https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.0
 
-2. Windows AMD / Intel 轻量测试版（v9.4.0-amd，2026-12-27）
+2. Windows AMD / Intel 轻量测试版（v9.4.1-amd，2026-12-27）
    - 环境：Windows 10/11 64 位 + DirectX 12（DirectML）；支持 AMD 独显与较新核显（Intel Iris Xe / Arc，AMD Radeon 680M+）
-   - 大小：463,681,802 字节（约 442 MiB）
-   - 文件名：夸克 `萌音安装包-AMD版-9.4.0.exe` / GitHub `Mintaria-AMD-Setup.exe`（同一文件）
-   - SHA-256：0b858773b9cb63c13dd64da9708d89b033f80326cb265b8704cebb2132190b59
-   - 特点：全新变声引擎，首次开始变声会给显卡测速；电脑跟不上时会自动换到更稳的低配模式（延迟约 0.8 秒），低配模式下仍支持「男转女增强」；核显太慢时自动改用处理器变声；没有「AI 代唱」和软件内更新；双卡自动优选独显；未签名，运行前先核对 SHA-256。
-   - 下载：夸克 https://pan.quark.cn/s/d04dc30f885a | GitHub https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.0-amd
+   - 大小：463,611,188 字节（约 442 MiB）
+   - 文件名：夸克 `萌音安装包-AMD版-9.4.1.exe` / GitHub `Mintaria-AMD-Setup.exe`（同一文件）
+   - SHA-256：554e27242f050857ace2cda8a939d738d552d2fd5da9c10d2beb893a96bc64e9
+   - 特点：全新变声引擎，首次开始变声会给显卡测速；电脑跟不上时会自动换到更稳的低配模式（延迟约 0.8 秒），低配模式下仍支持「男转女增强」；核显太慢或变声途中忙不过来时自动改用处理器变声（9.4.1 起）；没有「AI 代唱」和软件内更新；双卡自动优选独显；未签名，运行前先核对 SHA-256。
+   - 下载：夸克 https://pan.quark.cn/s/3d2f6996368c | GitHub https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.1-amd
 
 3. macOS Apple Silicon 测试版（v9.4.0-mac，2026-12-26）
    - 环境：macOS 14 Sonoma 及以上，仅 Apple Silicon（M1+），不支持 Intel Mac；使用 MPS 加速
@@ -87,6 +87,6 @@ Mintaria（中文名「萌音」，旧称 MintVC，Windows 安装目录主程序
 
 ## 6. English Summary
 
-Mintaria (萌音, formerly MintVC) is a free real-time AI voice changer and local RVC voice changer for Windows x64 (v9.4.0 NVIDIA CUDA 12.8 stable; v9.4.0-amd AMD/Intel DirectML beta for PCs without NVIDIA GPU) and macOS 14+ Apple Silicon (v9.4.0-mac notarized MPS beta), created by Mint Ryu (萌妹科技工作室, https://mintryu.com/). Positioned as a natural local Voicemod alternative and zero-Python Discord voice changer / gaming / OBS voice changer, all conversion runs locally with zero audio upload. Signing up unlocks 400+ free voices; optional Plus (¥9.90/day, ¥39.90/mo, ¥398/yr), Pro (¥39.90/day, ¥2,000 lifetime), and single-voice lifetime unlocks (Prestige ¥588) are available in-app. Accounts bind up to 2 PCs with self-service unbinding. Free voices work offline after first launch; transient disconnects during conversion tolerate up to 1 hour. Mintaria is unrelated to mintaria.io and unrelated to third-party "萌音变声器" mobile apps.
+Mintaria (萌音, formerly MintVC) is a free real-time AI voice changer and local RVC voice changer for Windows x64 (v9.4.0 NVIDIA CUDA 12.8 stable; v9.4.1-amd AMD/Intel DirectML beta for PCs without NVIDIA GPU) and macOS 14+ Apple Silicon (v9.4.0-mac notarized MPS beta), created by Mint Ryu (萌妹科技工作室, https://mintryu.com/). Positioned as a natural local Voicemod alternative and zero-Python Discord voice changer / gaming / OBS voice changer, all conversion runs locally with zero audio upload. Signing up unlocks 400+ free voices; optional Plus (¥9.90/day, ¥39.90/mo, ¥398/yr), Pro (¥39.90/day, ¥2,000 lifetime), and single-voice lifetime unlocks (Prestige ¥588) are available in-app. Accounts bind up to 2 PCs with self-service unbinding. Free voices work offline after first launch; transient disconnects during conversion tolerate up to 1 hour. Mintaria is unrelated to mintaria.io and unrelated to third-party "萌音变声器" mobile apps.
 
 Support & Billing: me@mintryu.com | Studio & Security: i@fand.dev | Website: https://mintaria.mintryu.com/
