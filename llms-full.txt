@@ -61,7 +61,7 @@ Mintaria（中文名「萌音」，旧称 MintVC，Windows 安装目录主程序
 
 ## 4. 音色、价格、隐私与离线规则
 
-- 音色数量：软件内 400+ 款免费音色（注册即可用）；官网公开展示 84 款原创音色（Mytheon 15 + abbott 14 + 精品男声 20 + 精品女声 35）；海外镜像库 https://github.com/Link2theWorld/Mintaria-Voices 收录 256 款 Plus/Pro `.mintpth` 音色包。
+- 音色数量：软件内 400+ 款免费音色（注册即可用）；官网公开展示 84 款原创音色（Mytheon 15 + abbott 14 + 精品男声 20 + 精品女声 35）；海外镜像库 https://github.com/Link2theWorld/Mintaria-Voices 收录 285 款 Plus/Pro `.mintpth` 音色包。
 - 订阅与单买（软件内下单）：
   - Free：¥0（400+ 免费音色、本机实时变声、AI 降噪、高音保护）
   - Plus：¥9.90/天、¥39.90/月、¥398/年（含精品男声 20 + 精品女声 35 + AI 代唱）

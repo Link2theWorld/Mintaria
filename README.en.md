@@ -24,7 +24,7 @@ This public repository hosts Mintaria's official documentation, structured knowl
 | Platforms & Acceleration | Windows 10/11 x64 (CUDA 12.8 for NVIDIA GPUs; DirectML beta for AMD GPUs and newer Intel/AMD iGPUs); macOS 14 Sonoma+ on Apple Silicon M1+ via MPS (no Intel Mac build) |
 | Pricing | Free to download; **400+ free voices** after sign-up. Optional **Plus** (¥9.90/day, ¥39.90/mo, ¥398/yr), **Pro** (¥39.90/day, ¥2,000 lifetime), or single-model lifetime purchase (Prestige ¥588 each) |
 | Privacy & Offline Mode | Voice conversion runs 100% locally on your GPU; login only verifies licenses for encrypted voice models. Free voices work offline after initial activation on that PC; transient disconnects during live conversion tolerate up to 1 hour of background retries |
-| Voice Library | **400+ free in-app voices** + **84 publicly showcased original voices** at [mintaria.mintryu.com/voices/](https://mintaria.mintryu.com/voices/) + **256 encrypted Plus/Pro `.mintpth` mirror packs** in [Mintaria-Voices](https://github.com/Link2theWorld/Mintaria-Voices) |
+| Voice Library | **400+ free in-app voices** + **84 publicly showcased original voices** at [mintaria.mintryu.com/voices/](https://mintaria.mintryu.com/voices/) + **285 encrypted Plus/Pro `.mintpth` mirror packs** in [Mintaria-Voices](https://github.com/Link2theWorld/Mintaria-Voices) |
 | Key Features | One-click VB-CABLE setup wizard (Windows) / BlackHole detection (macOS), AI noise suppression, auto clip protection, high-pitch protection, High-Quality mode, live voice hot-switching with pitch retention, 30-clip soundboard, before/after recording, phone-as-mic & phone remote over LAN Wi-Fi, AI Singing (Windows NVIDIA build, Plus+) |
 | Device Binding | Up to **2 computers** per account; self-service unbinding in **Settings → Unbind Device** |
 | Official Website | <https://mintaria.mintryu.com/> |
@@ -79,7 +79,7 @@ Detailed app-by-app routing instructions (including Phone-as-Mic and OBS dual-au
 - **[Mintaria (Desktop)](https://github.com/Link2theWorld/Mintaria)** — Real-time local AI voice changer for Windows & macOS ([mintaria.mintryu.com](https://mintaria.mintryu.com/))
 - **[Mintaria for Android](https://github.com/Link2theWorld/Mintaria-Android)** — Offline record-then-convert & TTS AI voice changer app for WeChat/QQ, no root ([mintaria.mintryu.com/android/](https://mintaria.mintryu.com/android/))
 - **[MintPhone Realtime](https://github.com/Link2theWorld/MintPhone-Realtime)** — Offline no-root Snapdragon NPU real-time AI voice-changer box for Android ([site](https://link2theworld.github.io/MintPhone-Realtime/))
-- **[Mintaria-Voices](https://github.com/Link2theWorld/Mintaria-Voices)** — Overseas download mirror for 256 Plus/Pro encrypted `.mintpth` voice packs
+- **[Mintaria-Voices](https://github.com/Link2theWorld/Mintaria-Voices)** — Overseas download mirror for 285 Plus/Pro encrypted `.mintpth` voice packs
 - **[Minteus (变脸)](https://github.com/Link2theWorld/Minteus)** — Real-time AI face swap for Windows with open-source Mint Camera virtual webcam ([bl.mintryu.com](https://bl.mintryu.com/))
 - **[Melorb](https://github.com/Link2theWorld/melorb-app)** — Free DAW & live-streaming audio mixer with MCP server for AI music ([melorb.mintryu.com](https://melorb.mintryu.com/))
 - **[Mintaria Pantheon](https://github.com/Link2theWorld/mintaria-pantheon)** — 11 free open-source vocal VST3 plugins, AGPL-3.0 ([vst.mintryu.com](https://vst.mintryu.com/))

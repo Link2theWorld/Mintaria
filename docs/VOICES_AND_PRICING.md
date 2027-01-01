@@ -14,7 +14,7 @@
    - **abbott 系列（14 款，Prestige，made by abbott）** → Pro 会员或单买永久。
    - **精品男声（20 款，Made by Mint）** → Plus / Pro 会员或单买永久。
    - **精品女声（35 款）** → Plus / Pro 会员或单买永久。
-3. **海外高速镜像音色包仓库（[Mintaria-Voices](https://github.com/Link2theWorld/Mintaria-Voices)）**：共收录 **256 款**加密 `.mintpth` 音色包（涵盖设计师系列 15、精品男声 20、精品女声 62、爱豆系列 83、Myntheon 系列 16、abbott 风系列 39、萌妹系列 17、呆小橘系列 4），提供机器可读索引 [`voices.json`](https://github.com/Link2theWorld/Mintaria-Voices/blob/main/voices.json)。国内用户在客户端直接走夸克下载更快；海外用户可在该仓库下载后点击客户端「一键导入」。
+3. **海外高速镜像音色包仓库（[Mintaria-Voices](https://github.com/Link2theWorld/Mintaria-Voices)）**：共收录 **285 款**加密 `.mintpth` 音色包（涵盖设计师系列 15、精品男声 22、精品女声 76、爱豆系列 83、Myntheon 系列 29、abbott 风系列 39、萌妹系列 17、呆小橘系列 4），提供机器可读索引 [`voices.json`](https://github.com/Link2theWorld/Mintaria-Voices/blob/main/voices.json)。国内用户在客户端直接走夸克下载更快；海外用户可在该仓库下载后点击客户端「一键导入」。
 
 ---
 

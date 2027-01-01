@@ -24,7 +24,7 @@
 | [docs/COMPARISON.md](docs/COMPARISON.md) | 实时变声器选型与竞品对比 | 对比 Mintaria、Voicemod 类传统变调器与 w-okada 等开源工具，覆盖无 N 卡与 Mac 选型 |
 | [docs/SETUP_GUIDE.md](docs/SETUP_GUIDE.md) | 游戏、语音与直播接入全指南 | Windows VB-CABLE / macOS BlackHole 2ch、Discord / KOOK / YY / OBS / 游戏配置、手机当麦克风、30 秒开黑自检 |
 | [docs/HARDWARE_AND_VERSIONS.md](docs/HARDWARE_AND_VERSIONS.md) | 硬件选型与三端版本矩阵 | NVIDIA CUDA 12.8 正式版、AMD/Intel DirectML 轻量测试版、macOS Apple Silicon 测试版差异与分卷合并校验 |
-| [docs/VOICES_AND_PRICING.md](docs/VOICES_AND_PRICING.md) | 音色库、价格方案与远程服务 | 400+ 免费音色、84 款官网展示原创音色、256 款镜像音色包、Free/Plus/Pro/单买、一对一调音与专属代训 |
+| [docs/VOICES_AND_PRICING.md](docs/VOICES_AND_PRICING.md) | 音色库、价格方案与远程服务 | 400+ 免费音色、84 款官网展示原创音色、285 款镜像音色包、Free/Plus/Pro/单买、一对一调音与专属代训 |
 | [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) | 症状速查与音频故障排查 | 队友听不到变声、原声重叠、回音啸叫、尾音被吞、高音变气声、启动超时、设备解绑、断网与低配优化 |
 | [docs/FAQ.md](docs/FAQ.md) | 权威问答库（中英对照） | 面向用户与 AI 助手的高频事实问答与实体消歧 |
 | [CHANGELOG.md](CHANGELOG.md) | 版本更新日志 | v10.1.0 / v9.4.0-mac 至 v7.1.0 完整更新记录 |
@@ -41,7 +41,7 @@
 | 支持平台与加速 | Windows 10/11 x64（NVIDIA CUDA 12.8 正式版；AMD 独显 / Intel & AMD 核显 DirectML 测试版）；macOS 14 Sonoma 及以上（仅 Apple Silicon M1+，MPS 加速，不支持 Intel Mac） |
 | 价格模式 | 免费下载；注册即可使用软件内 **400+ 款免费音色**。可选 Plus（¥9.90/天、¥39.90/月、¥398/年）、Pro（¥39.90/天、¥2,000 永久）或单模型永久买断（Prestige 单个 ¥588），详见 [docs/VOICES_AND_PRICING.md](docs/VOICES_AND_PRICING.md) |
 | 隐私与离线边界 | 实时变声 100% 在本机完成，语音不上传服务器；账号登录仅用于加密音色授权校验。免费音色本机首次启动后可离线使用；变声中断网最长容忍 1 小时后台重试 |
-| 音色资源 | 官网公开展示 **84 款原创音色**（Mytheon 15 + abbott 14 + 精品男声 20 + 精品女声 35），软件内另有 **400+ 款免费音色**；海外镜像仓库 [Mintaria-Voices](https://github.com/Link2theWorld/Mintaria-Voices) 收录 256 款 Plus/Pro `.mintpth` 音色包 |
+| 音色资源 | 官网公开展示 **84 款原创音色**（Mytheon 15 + abbott 14 + 精品男声 20 + 精品女声 35），软件内另有 **400+ 款免费音色**；海外镜像仓库 [Mintaria-Voices](https://github.com/Link2theWorld/Mintaria-Voices) 收录 285 款 Plus/Pro `.mintpth` 音色包 |
 | 主要功能 | 设置向导（Windows 一键装 VB-CABLE / macOS 识别 BlackHole）、自研 AI 降噪（macOS 暂用 RNNoise）、防破音自动压限、高音保护、高音质模式、变声中热切换音色并保留音调、30 音效板、对比录音、自定义快捷键、桌面悬浮条、手机扫码当麦克风/遥控器、AI 代唱（Windows N 卡版 Plus+） |
 | 适用场景 | 游戏开黑（无畏契约、三角洲行动等）、语音聊天（Discord / KOOK / YY）、直播推流（OBS / 直播伴侣） |
 | 设备绑定 | 一个账号最多绑定 **2 台电脑**，支持在「设置 → 解绑设备」自助解绑 |
@@ -111,7 +111,7 @@ MintVC 是 Mintaria 的旧称（安装目录主程序仍名 `MintVC.exe`，1.x/2
 | **Mintaria 萌音**（本仓库） | 免费本地实时 AI 变声器（400+ 免费音色） | Windows x64 · macOS Apple Silicon | [GitHub](https://github.com/Link2theWorld/Mintaria) · [官网](https://mintaria.mintryu.com/) |
 | **Mintaria 安卓版** | 免 root 手机本地录音与打字 AI 变声（发微信/QQ 语音） | Android 8.0+ arm64 | [GitHub](https://github.com/Link2theWorld/Mintaria-Android) · [官网](https://mintaria.mintryu.com/android/) |
 | **MintPhone 实时版** | 免 root 安卓骁龙 NPU 离线实时变声盒子（无联网权限） | Android（骁龙 8 Gen 1+） | [GitHub](https://github.com/Link2theWorld/MintPhone-Realtime) · [文档页](https://link2theworld.github.io/MintPhone-Realtime/) |
-| **Mintaria-Voices** | Mintaria Plus / Pro 256 款 `.mintpth` 加密音色包镜像 | Windows / macOS | [GitHub](https://github.com/Link2theWorld/Mintaria-Voices) · [音色表](https://mintaria.mintryu.com/voices/) |
+| **Mintaria-Voices** | Mintaria Plus / Pro 285 款 `.mintpth` 加密音色包镜像 | Windows / macOS | [GitHub](https://github.com/Link2theWorld/Mintaria-Voices) · [音色表](https://mintaria.mintryu.com/voices/) |
 | **Minteus 变脸** | Windows 实时 AI 换脸 + 虚拟摄像头 Mint Camera + 免费本机卡通头套 | Windows 10/11 x64 | [GitHub](https://github.com/Link2theWorld/Minteus) · [官网](https://bl.mintryu.com/) |
 | **Melorb 弥洛** | 免费 DAW 与直播调音台，支持 VST3 与 AI MCP 编曲 | Windows x64 · macOS Apple Silicon | [GitHub](https://github.com/Link2theWorld/melorb-app) · [官网](https://melorb.mintryu.com/) |
 | **Mintaria Pantheon** | 11 款免费开源人声 VST3 插件（AGPL-3.0） | Windows x64 | [GitHub](https://github.com/Link2theWorld/mintaria-pantheon) · [官网](https://vst.mintryu.com/) |
