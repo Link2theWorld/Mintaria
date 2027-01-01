@@ -27,7 +27,7 @@
 | [docs/VOICES_AND_PRICING.md](docs/VOICES_AND_PRICING.md) | 音色库、价格方案与远程服务 | 400+ 免费音色、84 款官网展示原创音色、256 款镜像音色包、Free/Plus/Pro/单买、一对一调音与专属代训 |
 | [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) | 症状速查与音频故障排查 | 队友听不到变声、原声重叠、回音啸叫、尾音被吞、高音变气声、启动超时、设备解绑、断网与低配优化 |
 | [docs/FAQ.md](docs/FAQ.md) | 权威问答库（中英对照） | 面向用户与 AI 助手的高频事实问答与实体消歧 |
-| [CHANGELOG.md](CHANGELOG.md) | 版本更新日志 | v9.4.0 / v9.4.0-mac 至 v7.1.0 完整更新记录 |
+| [CHANGELOG.md](CHANGELOG.md) | 版本更新日志 | v10.1.0 / v9.4.0-mac 至 v7.1.0 完整更新记录 |
 | [SECURITY.md](SECURITY.md) | 安装包校验与安全报告 | SHA-256 校验命令、SmartScreen / macOS 公证核验与私密漏洞报告 |
 | [llms.txt](llms.txt) / [llms-full.txt](llms-full.txt) | 面向大模型与搜索引擎的事实清单 | 结构化产品事实、引用规范与单文件全量知识摘要 |
 
@@ -37,7 +37,7 @@
 
 | 项目 | 说明 |
 | --- | --- |
-| 当前最新版本 | **Windows NVIDIA 正式版 v9.4.0**（2026-12-27）；**Windows AMD/Intel 轻量测试版 v9.4.1-amd**（2026-12-27）；**macOS Apple Silicon 测试版 v9.4.0-mac**（2026-12-26） |
+| 当前最新版本 | **Windows NVIDIA 正式版 v10.1.0**（2027-01-01）；**Windows AMD/Intel 轻量测试版 v10.1.0-amd**（2027-01-01）；**macOS Apple Silicon 测试版 v9.4.0-mac**（2026-12-26） |
 | 支持平台与加速 | Windows 10/11 x64（NVIDIA CUDA 12.8 正式版；AMD 独显 / Intel & AMD 核显 DirectML 测试版）；macOS 14 Sonoma 及以上（仅 Apple Silicon M1+，MPS 加速，不支持 Intel Mac） |
 | 价格模式 | 免费下载；注册即可使用软件内 **400+ 款免费音色**。可选 Plus（¥9.90/天、¥39.90/月、¥398/年）、Pro（¥39.90/天、¥2,000 永久）或单模型永久买断（Prestige 单个 ¥588），详见 [docs/VOICES_AND_PRICING.md](docs/VOICES_AND_PRICING.md) |
 | 隐私与离线边界 | 实时变声 100% 在本机完成，语音不上传服务器；账号登录仅用于加密音色授权校验。免费音色本机首次启动后可离线使用；变声中断网最长容忍 1 小时后台重试 |
@@ -53,14 +53,14 @@
 
 | 版本 | 适用设备 | 官方下载渠道 | 完整包大小 | SHA-256 |
 | --- | --- | --- | --- | --- |
-| **v9.4.0 正式版**（NVIDIA） | Windows 10/11 x64 + NVIDIA 显卡（CUDA 12.8） | [官网下载](https://mintaria.mintryu.com/download/) · [夸克网盘](https://pan.quark.cn/s/15386d78332f) · [GitHub 6 分卷](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.0) | 3,144,694,304 字节（约 2.93 GiB） | `f11e51cc9b1e115e05f94f81bf0709f962a61aacb3a39cf1601f31e2c2044b12` |
-| **v9.4.1-amd 测试版**（轻量版） | Windows 10/11 x64 + AMD 独显 / Intel & AMD 核显（DX12 / DirectML） | [夸克网盘](https://pan.quark.cn/s/3d2f6996368c) · [GitHub](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.1-amd) | 463,611,188 字节（约 442 MiB） | `554e27242f050857ace2cda8a939d738d552d2fd5da9c10d2beb893a96bc64e9` |
+| **v10.1.0 正式版**（NVIDIA） | Windows 10/11 x64 + NVIDIA 显卡（CUDA 12.8） | [官网下载](https://mintaria.mintryu.com/download/) · [夸克网盘](https://pan.quark.cn/s/12b2bc491678) · [GitHub 7 分卷](https://github.com/Link2theWorld/Mintaria/releases/tag/v10.1.0) | 3,185,969,056 字节（约 2.97 GiB） | `6e42a6807c36f00fbe2a6b1e88ef8443d36bbf2844382deee7664da02ed3f04b` |
+| **v10.1.0-amd 测试版**（轻量版） | Windows 10/11 x64 + AMD 独显 / Intel & AMD 核显（DX12 / DirectML） | [夸克网盘](https://pan.quark.cn/s/3499235193f0) · [GitHub](https://github.com/Link2theWorld/Mintaria/releases/tag/v10.1.0-amd) | 473,870,426 字节（约 452 MiB） | `62a3a1d399f4718e8c5ecc0c9ec24adbb1d76741f423f39da3325ec848c4c6ed` |
 | **v9.4.0-mac 测试版**（Apple 芯片） | macOS 14 Sonoma+ 且为 Apple Silicon（M1 及以上，不支持 Intel Mac） | [夸克网盘 DMG](https://pan.quark.cn/s/7c8dc0356bd2) · [GitHub DMG](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.0-mac) | 1,434,797,429 字节（约 1.34 GiB） | `f2408d4115a3b16e61e8710476fd6dbfd8a26b58c2e2eae5cca8a290dbd15806` |
 
 ### 安装要点
 
-- **Windows 安装**：夸克文件名 `萌音安装包-9.4.0.exe` / `萌音安装包-AMD版-9.4.1.exe` 与 GitHub 上的 `Mintaria Setup.exe`（分卷合并后）/ `Mintaria-AMD-Setup.exe` 是完全相同的文件（SHA-256 一致）。双击后选择**新的空目录**安装，不要覆盖旧版本目录，也不要让轻量版覆盖 NVIDIA 版；无需另装 Python 或 CUDA。v9.4.0 仅提供完整安装包，不提供升级补丁。
-- **GitHub 分卷合并**：下载全部 `Mintaria.Setup.exe.001`–`.006`（NVIDIA 版）和 `Merge-Mintaria-Setup.cmd` 到同一文件夹，双击 `Merge-Mintaria-Setup.cmd` 自动合并并校验 SHA-256。轻量版 9.4.1 是单个 `Mintaria-AMD-Setup.exe`，不用合并分卷。详细校验步骤见 [SECURITY.md](SECURITY.md)。
+- **Windows 安装**：夸克文件名 `萌音安装包-10.1.0.exe` / `萌音安装包-AMD版-10.1.0.exe` 与 GitHub 上的 `Mintaria Setup.exe`（分卷合并后）/ `Mintaria-AMD-Setup.exe` 是完全相同的文件（SHA-256 一致）。双击后选择**新的空目录**安装，不要覆盖旧版本目录，也不要让轻量版覆盖 NVIDIA 版；无需另装 Python 或 CUDA。v10.1.0 仅提供完整安装包，不提供升级补丁。
+- **GitHub 分卷合并**：下载全部 `Mintaria.Setup.exe.001`–`.007`（NVIDIA 版）和 `Merge-Mintaria-Setup.cmd` 到同一文件夹，双击 `Merge-Mintaria-Setup.cmd` 自动合并并校验 SHA-256。轻量版 10.1.0 是单个 `Mintaria-AMD-Setup.exe`，不用合并分卷。详细校验步骤见 [SECURITY.md](SECURITY.md)。
 - **macOS 安装**：打开 `Mintaria-9.4.0-macOS-arm64.dmg`，将 Mintaria 拖入「应用程序」，首次打开允许麦克风权限。DMG 已通过 **Apple Developer ID 签名与 Apple 公证**，可直接打开。接入游戏/语音/OBS 需要另装虚拟声卡 [BlackHole 2ch](docs/SETUP_GUIDE.md#macos-虚拟声卡配置blackhole-2ch)。
 - **默认附带音色**：安装包默认附带免费音色「风妈」；其余 400+ 款免费音色及付费音色均在客户端「音色展示」内下载导入。
 
@@ -68,13 +68,15 @@
 
 ---
 
-## 9.4.0 核心更新摘要
+## 10.1.0 核心更新摘要
 
-- **三个版本都有**：登录和付款出码更快了；网络不好、连不上的时候，会自动换一条路，不用重新点。
-- **两个 Windows 版本**：新增两个音色，Myntheon 系列的「芽芽」（Pro）和免费的「大肥鱼」。
-- **Windows 轻量版（AMD / Intel 显卡）**：变声引擎和 9.3.0 一样；没有「AI 代唱」，也没有软件内更新，需要代唱请继续用 [v9.2.0-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.2.0-amd)。
-- **macOS Apple Silicon 测试版（v9.4.0-mac，2026-12-26）**：从 9.2.0 更新到 9.4.0，其他功能和 9.2.0 相同。
-- **Windows 轻量版 9.4.1（2026-12-27）**：修好了用核显变声时「有输入、没输出」或断断续续的问题，核显忙不过来时会自动改用处理器继续变声。N 卡版仍是 9.4.0。
+- **下载音色更省事**：在音色商店点「下载」，会直接打开夸克；下好以后自动加进音色库，不用再手动导入。
+- **新增 28 款音色**：Myntheon 系列 12 款（Pro），精品女声 14 款、精品男声 2 款（Plus 及以上）。
+- **Pro 音色换了新的音色包**：标着「有新版」的重新下载一次就好，旧的暂时还能用。新的音色包要用 10.1.0 或更新的软件打开。
+- **没装完整会提醒你**（10.0.0 起）：发现少了文件会弹窗，点「重新下载」就行。
+- **抗噪（试用）**（10.0.0 起，NVIDIA 版）：周围吵、声音忽高忽低时，可以在「设置 → 声音效果 → 音高识别」里试试。
+- **Windows 轻量版（AMD / Intel 显卡）**：没有「抗噪」和「AI 代唱」，也没有软件内更新。
+- **macOS Apple Silicon 测试版**：仍是 v9.4.0-mac。
 
 完整版本历史见 [CHANGELOG.md](CHANGELOG.md) 与 [官网更新日志](https://mintaria.mintryu.com/changelog/)。
 
@@ -89,7 +91,7 @@
 不会。实时变声完全在用户本机显卡（NVIDIA CUDA / AMD & Intel DirectML / Apple Silicon MPS）上运行，账号登录仅用于加密音色授权校验。
 
 **没有 NVIDIA 显卡或用 Mac 能用吗？**
-都可以。AMD 独显与较新核显（Intel Iris Xe / Arc、AMD Radeon 680M+）请装 [v9.4.1-amd 轻量版](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.1-amd)；M1 及以上芯片的 Mac（macOS 14+）请装 [v9.4.0-mac 测试版](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.0-mac)。详情见 [docs/HARDWARE_AND_VERSIONS.md](docs/HARDWARE_AND_VERSIONS.md)。
+都可以。AMD 独显与较新核显（Intel Iris Xe / Arc、AMD Radeon 680M+）请装 [v10.1.0-amd 轻量版](https://github.com/Link2theWorld/Mintaria/releases/tag/v10.1.0-amd)；M1 及以上芯片的 Mac（macOS 14+）请装 [v9.4.0-mac 测试版](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.0-mac)。详情见 [docs/HARDWARE_AND_VERSIONS.md](docs/HARDWARE_AND_VERSIONS.md)。
 
 **怎么接入 Discord、KOOK、YY、无畏契约或 OBS？**
 Windows 端点击音频区「不会设置？点我」按向导一键安装随附的 VB-CABLE 虚拟声卡；macOS 端安装 BlackHole 2ch。在目标软件的麦克风输入中选择虚拟声卡输出端，并全程佩戴耳机。完整分软件图解与 30 秒自检清单见 [docs/SETUP_GUIDE.md](docs/SETUP_GUIDE.md)。
@@ -121,8 +123,12 @@ MintVC 是 Mintaria 的旧称（安装目录主程序仍名 `MintVC.exe`，1.x/2
 
 | 版本 | 类型 | 平台 | 发布说明 |
 | --- | --- | --- | --- |
-| [v9.4.0](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.0) | 正式版（最新 Win） | Windows NVIDIA | 登录和付款更快、连不上自动换路、新增两个音色 |
-| [v9.4.1-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.1-amd) | 测试版（最新轻量版） | Windows AMD / Intel | 核显忙不过来时自动改用处理器，没有 AI 代唱 |
+| [v10.1.0](https://github.com/Link2theWorld/Mintaria/releases/tag/v10.1.0) | 正式版（最新 Win） | Windows NVIDIA | 下载音色自动加进音色库、新增 28 款音色、Pro 音色换新包 |
+| [v10.1.0-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v10.1.0-amd) | 测试版（最新轻量版） | Windows AMD / Intel | 同上，没有抗噪和 AI 代唱 |
+| [v10.0.0](https://github.com/Link2theWorld/Mintaria/releases/tag/v10.0.0) | 正式版 | Windows NVIDIA | 没装完整会提醒、新增抗噪（试用）、没开会员也能联系客服 |
+| [v10.0.0-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v10.0.0-amd) | 测试版 | Windows AMD / Intel | 没装完整会提醒、没开会员也能联系客服 |
+| [v9.4.0](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.0) | 正式版 | Windows NVIDIA | 登录和付款更快、连不上自动换路、新增两个音色 |
+| [v9.4.1-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.1-amd) | 测试版 | Windows AMD / Intel | 核显忙不过来时自动改用处理器，没有 AI 代唱 |
 | [v9.4.0-amd](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.0-amd) | 测试版 | Windows AMD / Intel | 登录和付款更快、新增两个音色，变声引擎和 9.3.0 一样，没有 AI 代唱 |
 | [v9.4.0-mac](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.4.0-mac) | 测试版（最新 Mac） | macOS Apple Silicon | 登录和付款更快、连不上自动换路 |
 | [v9.2.0-mac](https://github.com/Link2theWorld/Mintaria/releases/tag/v9.2.0-mac) | 测试版 | macOS Apple Silicon | Mintaria Mac 9.2.0（注册修复、热换音色、音效板、手机麦/遥控、BlackHole 向导） |
